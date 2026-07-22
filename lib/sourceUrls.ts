@@ -1,16 +1,16 @@
-/** Official 114 school-level source index published by the admission committee. */
-export const CAC_114_COLLEGE_LIST_URL =
-  "https://www.cac.edu.tw/CacLink/apply114/114appLy_3Hd_SieVe_QueRy_9dS4cqa1g_Kp3z/html_sieve_114_Ja9z51F/Standard/collegeList.htm" as const;
+/** Official 113 school-level source index retained by the admission committee. */
+export const CAC_113_COLLEGE_LIST_URL =
+  "https://www.cac.edu.tw/cacportal/apply_his_report/113/113_sieve_standard/collegeList.htm" as const;
 
-export const CAC_114_STANDARD_BASE_URL = new URL(
+export const CAC_113_STANDARD_BASE_URL = new URL(
   "./",
-  CAC_114_COLLEGE_LIST_URL,
+  CAC_113_COLLEGE_LIST_URL,
 ).href;
 
-/** The archived 114 list contains 66 university links. */
-export const CAC_114_EXPECTED_SCHOOL_COUNT = 66;
+/** The archived 113 list contains 66 university links. */
+export const CAC_113_EXPECTED_SCHOOL_COUNT = 66;
 
-export type SchoolSource114 = {
+export type SchoolSource113 = {
   schoolId: string;
   schoolName: string;
   reportHtmlUrl: string;
@@ -18,8 +18,8 @@ export type SchoolSource114 = {
   collegeListUrl: string;
 };
 
-const officialOrigin = new URL(CAC_114_COLLEGE_LIST_URL).origin;
-const officialPathPrefix = new URL(CAC_114_STANDARD_BASE_URL).pathname;
+const officialOrigin = new URL(CAC_113_COLLEGE_LIST_URL).origin;
+const officialPathPrefix = new URL(CAC_113_STANDARD_BASE_URL).pathname;
 
 function assertSchoolId(schoolId: string): void {
   if (!/^\d{3}$/.test(schoolId)) {
@@ -29,15 +29,15 @@ function assertSchoolId(schoolId: string): void {
 
 export function reportHtmlUrlForSchool(schoolId: string): string {
   assertSchoolId(schoolId);
-  return new URL(`report/${schoolId}.htm`, CAC_114_STANDARD_BASE_URL).href;
+  return new URL(`report/${schoolId}.htm`, CAC_113_STANDARD_BASE_URL).href;
 }
 
 export function reportImageUrlForSchool(schoolId: string): string {
   assertSchoolId(schoolId);
-  return new URL(`report/pict/${schoolId}.png`, CAC_114_STANDARD_BASE_URL).href;
+  return new URL(`report/pict/${schoolId}.png`, CAC_113_STANDARD_BASE_URL).href;
 }
 
-export function isOfficialCac114SourceUrl(value: string): boolean {
+export function isOfficialCac113SourceUrl(value: string): boolean {
   try {
     const url = new URL(value);
     return (
@@ -51,17 +51,17 @@ export function isOfficialCac114SourceUrl(value: string): boolean {
   }
 }
 
-export function assertOfficialCac114SourceUrl(value: string): void {
-  if (!isOfficialCac114SourceUrl(value)) {
-    throw new Error(`URL is outside the official CAC 114 source tree: ${value}`);
+export function assertOfficialCac113SourceUrl(value: string): void {
+  if (!isOfficialCac113SourceUrl(value)) {
+    throw new Error(`URL is outside the official CAC 113 source tree: ${value}`);
   }
 }
 
-export function resolveOfficialCac114SourceUrl(
+export function resolveOfficialCac113SourceUrl(
   value: string,
-  baseUrl: string = CAC_114_COLLEGE_LIST_URL,
+  baseUrl: string = CAC_113_COLLEGE_LIST_URL,
 ): string {
   const resolved = new URL(value, baseUrl).href;
-  assertOfficialCac114SourceUrl(resolved);
+  assertOfficialCac113SourceUrl(resolved);
   return resolved;
 }

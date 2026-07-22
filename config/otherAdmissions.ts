@@ -21,23 +21,23 @@ export type OtherAdmissionEntry = {
 
 export const OTHER_ADMISSION_SOURCES = {
   cac: {
-    label: "甄選委員會 114 申請入學 66 校官方總表",
-    url: "https://www.cac.edu.tw/apply114/system/ColQry_114applyXForStu_Fd87eO2q/TotalGsdShow.htm",
+    label: "甄選委員會 113 申請入學 66 校官方總表",
+    url: "https://www.cac.edu.tw/cacportal/apply_his_report/113/113_sieve_standard/collegeList.htm",
   },
   military: {
-    label: "國防部 114 學年度軍事學校正期班甄選入學",
-    url: "https://navy.mnd.gov.tw/policyroom/Policy_Info.aspx?CID=30249&ID=7&PID=239",
+    label: "國防部 113 學年度軍事學校正期班甄選入學",
+    url: "https://navy.mnd.gov.tw/PolicyRoom/Policy_Info.aspx?CID=30249&ID=7&PID=219",
   },
   policeUniversity: {
-    label: "中央警察大學 114 學年度學士班招生",
-    url: "https://daa.cpu.edu.tw/p/406-1033-43854%2Cr35.php",
+    label: "中央警察大學 113 學年度學士班招生",
+    url: "https://daa.cpu.edu.tw/p/406-1033-42144%2Cr35.php",
   },
   technology: {
-    label: "JCTV 114 學年度四技申請入學招生學校",
-    url: "https://www.jctv.ntut.edu.tw/caac/contents.php?academicYear=114&subId=105",
+    label: "JCTV 113 學年度四技申請入學招生學校",
+    url: "https://www.jctv.ntut.edu.tw/caac/contents.php?academicYear=113&subId=115",
   },
   moe: {
-    label: "教育部 114 學年度大專校院一覽表",
+    label: "教育部 113 學年度大專校院一覽表",
     url: "https://udb.moe.edu.tw/ulist/Resource",
   },
 } as const;
@@ -60,7 +60,7 @@ const MILITARY_ENTRIES: readonly OtherAdmissionEntry[] = [
 const NATIONAL_DEFENSE_MEDICAL_ENTRY: OtherAdmissionEntry = {
   id: "military-7",
   name: "國防醫學院",
-  aliases: ["國防醫學大學", "114年8月1日起現名"],
+  aliases: ["國防醫學大學"],
   category: "軍事院校",
   sourceLabel: OTHER_ADMISSION_SOURCES.military.label,
   sourceUrl: OTHER_ADMISSION_SOURCES.military.url,
@@ -140,7 +140,7 @@ const JCTV_SCHOOLS = [
   | readonly [string, string, readonly string[]]
 )[];
 
-export const JCTV_114_ENTRIES: readonly OtherAdmissionEntry[] = JCTV_SCHOOLS.map(
+export const JCTV_113_ENTRIES: readonly OtherAdmissionEntry[] = JCTV_SCHOOLS.map(
   ([code, name, aliases]) => ({
     id: `jctv-${code}`,
     code,
@@ -157,11 +157,11 @@ const OTHER_ROUTE_ENTRIES: readonly OtherAdmissionEntry[] = [
     id: "dila",
     name: "法鼓學校財團法人法鼓文理學院",
     aliases: ["法鼓文理學院"],
-    note: "114 為單獨招生，不適用 CAC 學測倍率篩選回測。",
+    note: "113 為單獨招生，不適用 CAC 學測倍率篩選回測。",
     category: "其他管道",
-    sourceLabel: "法鼓文理學院 114 學年度佛教學系學士班單獨招生簡章",
+    sourceLabel: "法鼓文理學院 113 學年度佛教學系學士班單獨招生簡章",
     sourceUrl:
-      "https://www.dila.edu.tw/files/Handbook/114%E5%AD%B8%E5%B9%B4/%E9%99%84%E4%BB%B63_114%E5%AD%B8%E5%B9%B4%E5%BA%A6%E4%BD%9B%E6%95%99%E5%AD%B8%E7%B3%BB%E5%AD%B8%E5%A3%AB%E7%8F%AD%E5%96%AE%E7%8D%A8%E6%8B%9B%E7%94%9F%E8%80%83%E8%A9%A6%E7%B0%A1%E7%AB%A0.pdf",
+      "https://www.dila.edu.tw/files/Handbook/%E7%8D%A8%E6%8B%9B/113%E5%AD%B8%E5%B9%B4/%E6%B3%95%E9%BC%93%E6%96%87%E7%90%86%E5%AD%B8%E9%99%A2113%E5%AD%B8%E5%B9%B4%E5%BA%A6%E4%BD%9B%E6%95%99%E5%AD%B8%E7%B3%BB%E5%AD%B8%E5%A3%AB%E7%8F%AD%E5%96%AE%E7%8D%A8%E6%8B%9B%E7%94%9F%E8%80%83%E8%A9%A6%E7%B0%A1%E7%AB%A0%28113%E5%AD%B8%E5%B9%B4%E5%BA%A6%E7%AC%AC1%E6%AC%A1%E6%8B%9B%E7%94%9F%E5%A7%94%E5%93%A1%E6%9C%83%E6%A0%B8%E5%AE%9A%E7%89%88%291121031.pdf",
   },
   {
     id: "tcpa",
@@ -177,26 +177,25 @@ const OTHER_ROUTE_ENTRIES: readonly OtherAdmissionEntry[] = [
     id: "nou",
     name: "國立空中大學",
     aliases: ["空大"],
-    note: "114 大學部免入學考試，不適用 CAC 學測倍率篩選回測。",
+    note: "113 大學部免入學考試，不適用 CAC 學測倍率篩選回測。",
     category: "其他管道",
-    sourceLabel: "國立空中大學 114 學年度招生簡章",
-    sourceUrl: "https://studadm.nou.edu.tw/FileUploads/File/794/11432701.pdf",
+    sourceLabel: "國立空中大學 113 學年度招生專區",
+    sourceUrl: "https://studadm.nou.edu.tw/Recruit/",
   },
   {
     id: "ouk",
     name: "高雄市立空中大學",
     aliases: ["高雄空大"],
-    note: "114 學年度免入學考試，不適用 CAC 學測倍率篩選回測。",
+    note: "113 學年度免入學考試，不適用 CAC 學測倍率篩選回測。",
     category: "其他管道",
-    sourceLabel: "高雄市立空中大學 114 學年度招生簡章",
-    sourceUrl:
-      "https://www.ouk.edu.tw/FileDownLoad/FileUpload/20250703161727074134.pdf",
+    sourceLabel: "高雄市立空中大學官方招生資訊",
+    sourceUrl: "https://www.ouk.edu.tw/SchoolInformation/AdmissionsInformation",
   },
   {
     id: "tpa",
     name: "臺灣警察專科學校",
     aliases: ["台灣警察專科學校", "警專"],
-    note: "114 為二年制專科警員班，非學士班且不採學測。",
+    note: "113 為二年制專科警員班，非學士班且不採學測。",
     category: "其他管道",
     sourceLabel: "臺灣警察專科學校官方招生簡章",
     sourceUrl: "https://exam.tpa.edu.tw/var/file/22/1022/img/336/351254907.pdf",
@@ -207,6 +206,6 @@ export const OTHER_ADMISSION_ENTRIES: readonly OtherAdmissionEntry[] = [
   ...MILITARY_ENTRIES,
   NATIONAL_DEFENSE_MEDICAL_ENTRY,
   POLICE_UNIVERSITY_ENTRY,
-  ...JCTV_114_ENTRIES,
+  ...JCTV_113_ENTRIES,
   ...OTHER_ROUTE_ENTRIES,
 ];

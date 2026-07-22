@@ -1,5 +1,5 @@
 {
-  "name": "admission-114-screening-review",
+  "name": "admission-113-screening-review",
   "version": "0.1.0",
   "private": true,
   "engines": {
@@ -15,9 +15,13 @@
     "lint": "eslint . --ignore-pattern dist --ignore-pattern .next",
     "data:fetch": "node --experimental-strip-types scripts/fetchSources.ts",
     "data:catalog": "node --experimental-strip-types scripts/fetchProgramCatalog.ts",
-    "data:build": "node --experimental-strip-types scripts/buildProgramsFromOfficial.ts",
+    "data:catalog:113": "node --experimental-strip-types scripts/build113CatalogFromOfficial.ts",
+    "data:catalog-vision:113": "node --experimental-strip-types scripts/build113CatalogCellVision.ts && node --experimental-strip-types scripts/apply113CatalogCellVision.ts",
+    "data:resolve:113": "node --experimental-strip-types scripts/resolve113Thresholds.ts",
+    "data:audit:113": "node --experimental-strip-types scripts/audit113ThresholdCells.ts && node --experimental-strip-types scripts/render113ResolutionAudit.ts",
+    "data:build": "npm run data:resolve:113 && node --experimental-strip-types scripts/buildProgramsFromOfficial.ts",
     "data:learning-groups": "node --experimental-strip-types scripts/buildOfficialLearningGroups.ts",
-    "data:validate": "node --experimental-strip-types scripts/validatePrograms.ts data/programs_114.json",
+    "data:validate": "node --experimental-strip-types scripts/validatePrograms.ts data/programs_113.json",
     "db:generate": "drizzle-kit generate"
   },
   "dependencies": {

@@ -92,13 +92,13 @@ describe("school query state", () => {
     ).toEqual(["自然組"]);
   });
 
-  it("v7 的單一組別狀態會升級為複選陣列", () => {
+  it("不會把 114 v7 的舊年度組別帶進 113 查詢", () => {
     const restored = restoreFromSession("admission-114-query-v7", {
       ...DEFAULT_QUERY_STATE,
       groupSelection: "社會組",
     });
 
-    expect(restored.groupSelection).toEqual(["社會組"]);
+    expect(restored.groupSelection).toEqual([]);
   });
 
   it("官方十八學群可不選、單選或複選並安全寫入網址", () => {
@@ -240,24 +240,24 @@ describe("school query state", () => {
     ]);
   });
 
-  it("v3 session 的群組模式會忽略殘留自訂學校", () => {
+  it("不會載入 114 v3 的舊年度群組模式", () => {
     const restored = restoreFromSession("admission-114-query-v3", {
       schoolSelection: "top",
       customSchoolIds: ["108"],
     });
 
-    expect(restored.schoolGroupIds).toEqual([SCHOOL_GROUP_IDS.TOP]);
+    expect(restored.schoolGroupIds).toEqual([]);
     expect(restored.customSchoolIds).toEqual([]);
   });
 
-  it("v3 session 的自訂模式會保留有效校碼", () => {
+  it("不會載入 114 v3 的舊年度自訂校碼", () => {
     const restored = restoreFromSession("admission-114-query-v3", {
       schoolSelection: "custom",
       customSchoolIds: ["108", "bad"],
     });
 
     expect(restored.schoolGroupIds).toEqual([]);
-    expect(restored.customSchoolIds).toEqual(["108"]);
+    expect(restored.customSchoolIds).toEqual([]);
   });
 
   it("非法分類與校碼會被忽略，空選擇代表全部學校", () => {

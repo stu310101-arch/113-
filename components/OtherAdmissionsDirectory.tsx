@@ -81,7 +81,7 @@ export function OtherAdmissionsDirectory() {
             rel="noreferrer"
             target="_blank"
           >
-            甄選委員會 114 申請入學官方總表的 <strong>66 所學校</strong>
+            甄選委員會 113 申請入學官方總表的 <strong>66 所學校</strong>
           </a>
           。軍事院校、警政院校、科技校院與部分單獨招生學校使用不同招生系統，
           所以不會混入同一套倍率篩選回測；你可以在這裡找到它們的官方招生管道。
@@ -114,7 +114,7 @@ export function OtherAdmissionsDirectory() {
         >
           <span>科技校院</span>
           <b>JCTV 四技申請入學</b>
-          <small>114 學年度共 59 校 ↗</small>
+          <small>113 學年度共 59 校 ↗</small>
         </a>
         <a
           href={OTHER_ADMISSION_SOURCES.moe.url}
@@ -234,7 +234,7 @@ export function OtherAdmissionsDirectory() {
       </section>
 
       <aside className="other-admission-warning">
-        此頁只提供官方招生入口，不把不同制度的門檻硬套進 CAC 66 校回測。法鼓文理學院、臺灣戲曲學院與兩所空中大學不適用 CAC 學測回測；臺灣警察專科學校 114 招收二年制專科警員班，非學士班且不採學測。軍事、警政或其他特殊招生也可能另有資格、體檢、口試、體能或專業項目，請以各校當年度官方簡章為準。
+        此頁只提供官方招生入口，不把不同制度的門檻硬套進 CAC 66 校回測。法鼓文理學院、臺灣戲曲學院與兩所空中大學不適用 CAC 學測回測；臺灣警察專科學校 113 招收二年制專科警員班，非學士班且不採學測。軍事、警政或其他特殊招生也可能另有資格、體檢、口試、體能或專業項目，請以各校當年度官方簡章為準。
       </aside>
     </>
   );

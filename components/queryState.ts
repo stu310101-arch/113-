@@ -87,16 +87,11 @@ export const DEFAULT_QUERY_STATE: AdmissionQueryState = {
   learningGroupIds: [],
 };
 
-const SESSION_KEY = "admission-114-query-v10";
-const LEGACY_SESSION_KEYS = [
-  { key: "admission-114-query-v9", usesLegacySchoolState: false },
-  { key: "admission-114-query-v8", usesLegacySchoolState: false },
-  { key: "admission-114-query-v7", usesLegacySchoolState: false },
-  { key: "admission-114-query-v6", usesLegacySchoolState: false },
-  { key: "admission-114-query-v5", usesLegacySchoolState: false },
-  { key: "admission-114-query-v4", usesLegacySchoolState: false },
-  { key: "admission-114-query-v3", usesLegacySchoolState: true },
-] as const;
+const SESSION_KEY = "admission-113-query-v1";
+const LEGACY_SESSION_KEYS: readonly {
+  key: string;
+  usesLegacySchoolState: boolean;
+}[] = [];
 const SCHOOL_MODE_PARAM = "schoolMode";
 const MULTI_SCHOOL_MODE = "multi";
 const APPLICANT_GENDER_PARAM = "gender";

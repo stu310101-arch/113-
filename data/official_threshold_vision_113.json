@@ -1,0 +1,6898 @@
+{
+  "academicYear": 113,
+  "method": "Digit-shape classifier trained only on official 113 quota and high-confidence threshold cells",
+  "sampleCounts": {
+    "0": 135,
+    "1": 450,
+    "2": 369,
+    "3": 226,
+    "4": 188,
+    "5": 150,
+    "6": 124,
+    "7": 100,
+    "8": 96,
+    "9": 94
+  },
+  "thresholdSampleCounts": {
+    "0": 13,
+    "1": 108,
+    "2": 67,
+    "3": 49,
+    "4": 49,
+    "5": 16,
+    "6": 12,
+    "7": 11,
+    "8": 8,
+    "9": 20
+  },
+  "ocrCrossCheck": {
+    "comparable": 188,
+    "matching": 176
+  },
+  "cells": [
+    {
+      "programCode": "001032",
+      "order": 1,
+      "value": 13,
+      "confidence": 0.05859375
+    },
+    {
+      "programCode": "001032",
+      "order": 2,
+      "value": 13,
+      "confidence": 0.06901041666666667
+    },
+    {
+      "programCode": "001032",
+      "order": 3,
+      "value": 15,
+      "confidence": 0.07552083333333333
+    },
+    {
+      "programCode": "001052",
+      "order": 1,
+      "value": 14,
+      "confidence": 0.09505208333333333
+    },
+    {
+      "programCode": "001052",
+      "order": 2,
+      "value": 53,
+      "confidence": 0.040364583333333336
+    },
+    {
+      "programCode": "001062",
+      "order": 1,
+      "value": 40,
+      "confidence": 0.23046875
+    },
+    {
+      "programCode": "001062",
+      "order": 2,
+      "value": 14,
+      "confidence": 0.03515625
+    },
+    {
+      "programCode": "001072",
+      "order": 1,
+      "value": 51,
+      "confidence": 0.005208333333333333
+    },
+    {
+      "programCode": "001072",
+      "order": 2,
+      "value": 14,
+      "confidence": 0.07291666666666667
+    },
+    {
+      "programCode": "001072",
+      "order": 3,
+      "value": 27,
+      "confidence": 0.16015625
+    },
+    {
+      "programCode": "001082",
+      "order": 1,
+      "value": 10,
+      "confidence": 0.0625
+    },
+    {
+      "programCode": "001082",
+      "order": 2,
+      "value": 6,
+      "confidence": 0.03515625
+    },
+    {
+      "programCode": "001082",
+      "order": 3,
+      "value": 45,
+      "confidence": 0.09375
+    },
+    {
+      "programCode": "001082",
+      "order": 4,
+      "value": 13,
+      "confidence": 0.06901041666666667
+    },
+    {
+      "programCode": "001162",
+      "order": 1,
+      "value": 29,
+      "confidence": 0.15104166666666666
+    },
+    {
+      "programCode": "001162",
+      "order": 2,
+      "value": 14,
+      "confidence": 0.09375
+    },
+    {
+      "programCode": "001172",
+      "order": 1,
+      "value": 29,
+      "confidence": 0.14322916666666666
+    },
+    {
+      "programCode": "001172",
+      "order": 2,
+      "value": 15,
+      "confidence": 0.03645833333333333
+    },
+    {
+      "programCode": "001182",
+      "order": 1,
+      "value": 29,
+      "confidence": 0.15104166666666666
+    },
+    {
+      "programCode": "001182",
+      "order": 2,
+      "value": 14,
+      "confidence": 0.09375
+    },
+    {
+      "programCode": "001242",
+      "order": 1,
+      "value": 14,
+      "confidence": 0.044270833333333336
+    },
+    {
+      "programCode": "001242",
+      "order": 2,
+      "value": 59,
+      "confidence": 0.15755208333333334
+    },
+    {
+      "programCode": "001242",
+      "order": 3,
+      "value": null,
+      "confidence": 1
+    },
+    {
+      "programCode": "001252",
+      "order": 1,
+      "value": 14,
+      "confidence": 0.057291666666666664
+    },
+    {
+      "programCode": "001252",
+      "order": 2,
+      "value": 55,
+      "confidence": 0.14713541666666666
+    },
+    {
+      "programCode": "001252",
+      "order": 3,
+      "value": null,
+      "confidence": 1
+    },
+    {
+      "programCode": "001382",
+      "order": 1,
+      "value": 47,
+      "confidence": 0.15885416666666666
+    },
+    {
+      "programCode": "001382",
+      "order": 2,
+      "value": 12,
+      "confidence": 0.06510416666666667
+    },
+    {
+      "programCode": "001402",
+      "order": 1,
+      "value": 42,
+      "confidence": 0.15234375
+    },
+    {
+      "programCode": "001402",
+      "order": 2,
+      "value": 11,
+      "confidence": 0.006510416666666667
+    },
+    {
+      "programCode": "001402",
+      "order": 3,
+      "value": 14,
+      "confidence": 0.06640625
+    },
+    {
+      "programCode": "001422",
+      "order": 1,
+      "value": 34,
+      "confidence": 0.05598958333333333
+    },
+    {
+      "programCode": "001422",
+      "order": 2,
+      "value": 14,
+      "confidence": 0.10026041666666666
+    },
+    {
+      "programCode": "001472",
+      "order": 1,
+      "value": 39,
+      "confidence": 0.0859375
+    },
+    {
+      "programCode": "001472",
+      "order": 2,
+      "value": 14,
+      "confidence": 0.10026041666666667
+    },
+    {
+      "programCode": "001472",
+      "order": 3,
+      "value": 26,
+      "confidence": 0.13020833333333331
+    },
+    {
+      "programCode": "001482",
+      "order": 1,
+      "value": 33,
+      "confidence": 0.05859375
+    },
+    {
+      "programCode": "001482",
+      "order": 2,
+      "value": 13,
+      "confidence": 0.036458333333333336
+    },
+    {
+      "programCode": "001492",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.040364583333333336
+    },
+    {
+      "programCode": "001492",
+      "order": 2,
+      "value": 14,
+      "confidence": 0.10026041666666667
+    },
+    {
+      "programCode": "001502",
+      "order": 1,
+      "value": 55,
+      "confidence": 0.09114583333333331
+    },
+    {
+      "programCode": "001502",
+      "order": 2,
+      "value": 27,
+      "confidence": 0.14322916666666666
+    },
+    {
+      "programCode": "001512",
+      "order": 1,
+      "value": 50,
+      "confidence": 0.09895833333333334
+    },
+    {
+      "programCode": "001512",
+      "order": 2,
+      "value": 27,
+      "confidence": 0.1484375
+    },
+    {
+      "programCode": "001522",
+      "order": 1,
+      "value": 39,
+      "confidence": 0.05598958333333333
+    },
+    {
+      "programCode": "001522",
+      "order": 2,
+      "value": 27,
+      "confidence": 0.14322916666666666
+    },
+    {
+      "programCode": "001542",
+      "order": 1,
+      "value": 54,
+      "confidence": 0.09114583333333331
+    },
+    {
+      "programCode": "001542",
+      "order": 2,
+      "value": 15,
+      "confidence": 0.0859375
+    },
+    {
+      "programCode": "001552",
+      "order": 1,
+      "value": 54,
+      "confidence": 0.09895833333333334
+    },
+    {
+      "programCode": "001552",
+      "order": 2,
+      "value": 28,
+      "confidence": 0.12760416666666666
+    },
+    {
+      "programCode": "001562",
+      "order": 1,
+      "value": 54,
+      "confidence": 0.09635416666666666
+    },
+    {
+      "programCode": "001562",
+      "order": 2,
+      "value": 28,
+      "confidence": 0.07942708333333334
+    },
+    {
+      "programCode": "001572",
+      "order": 1,
+      "value": 38,
+      "confidence": 0.0859375
+    },
+    {
+      "programCode": "001652",
+      "order": 1,
+      "value": 49,
+      "confidence": 0.24088541666666666
+    },
+    {
+      "programCode": "001652",
+      "order": 2,
+      "value": 27,
+      "confidence": 0.140625
+    },
+    {
+      "programCode": "001682",
+      "order": 1,
+      "value": 42,
+      "confidence": 0.17838541666666666
+    },
+    {
+      "programCode": "001682",
+      "order": 2,
+      "value": 711,
+      "confidence": 0.01171875
+    },
+    {
+      "programCode": "002012",
+      "order": 1,
+      "value": 51,
+      "confidence": 0.005208333333333333
+    },
+    {
+      "programCode": "002092",
+      "order": 1,
+      "value": 46,
+      "confidence": 0.2109375
+    },
+    {
+      "programCode": "002092",
+      "order": 2,
+      "value": 14,
+      "confidence": 0.07291666666666667
+    },
+    {
+      "programCode": "002102",
+      "order": 1,
+      "value": 26,
+      "confidence": 0.16015625
+    },
+    {
+      "programCode": "002102",
+      "order": 2,
+      "value": 12,
+      "confidence": 0.0390625
+    },
+    {
+      "programCode": "002112",
+      "order": 1,
+      "value": 26,
+      "confidence": 0.15364583333333334
+    },
+    {
+      "programCode": "002132",
+      "order": 1,
+      "value": 26,
+      "confidence": 0.15364583333333334
+    },
+    {
+      "programCode": "002152",
+      "order": 1,
+      "value": 38,
+      "confidence": 0.06640625
+    },
+    {
+      "programCode": "002152",
+      "order": 2,
+      "value": 14,
+      "confidence": 0.09375
+    },
+    {
+      "programCode": "002192",
+      "order": 1,
+      "value": 38,
+      "confidence": 0.06640625
+    },
+    {
+      "programCode": "002192",
+      "order": 2,
+      "value": 13,
+      "confidence": 0.06901041666666667
+    },
+    {
+      "programCode": "002192",
+      "order": 3,
+      "value": 11,
+      "confidence": 0.040364583333333336
+    },
+    {
+      "programCode": "002192",
+      "order": 4,
+      "value": 14,
+      "confidence": 0.010416666666666666
+    },
+    {
+      "programCode": "002202",
+      "order": 1,
+      "value": 41,
+      "confidence": 0.040364583333333336
+    },
+    {
+      "programCode": "002202",
+      "order": 2,
+      "value": 13,
+      "confidence": 0.0390625
+    },
+    {
+      "programCode": "002202",
+      "order": 3,
+      "value": 12,
+      "confidence": 0.09765625
+    },
+    {
+      "programCode": "002202",
+      "order": 4,
+      "value": 14,
+      "confidence": 0.010416666666666666
+    },
+    {
+      "programCode": "002272",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.040364583333333336
+    },
+    {
+      "programCode": "002272",
+      "order": 2,
+      "value": 10,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "002272",
+      "order": 3,
+      "value": 12,
+      "confidence": 0.06510416666666667
+    },
+    {
+      "programCode": "002342",
+      "order": 1,
+      "value": 9,
+      "confidence": 0.22265625
+    },
+    {
+      "programCode": "002342",
+      "order": 2,
+      "value": 47,
+      "confidence": 0.01302083333333337
+    },
+    {
+      "programCode": "002372",
+      "order": 1,
+      "value": 25,
+      "confidence": 0.10677083333333334
+    },
+    {
+      "programCode": "002372",
+      "order": 2,
+      "value": 12,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "002382",
+      "order": 1,
+      "value": 21,
+      "confidence": 0.06770833333333333
+    },
+    {
+      "programCode": "002382",
+      "order": 2,
+      "value": 12,
+      "confidence": 0.06510416666666667
+    },
+    {
+      "programCode": "002432",
+      "order": 1,
+      "value": 35,
+      "confidence": 0.0625
+    },
+    {
+      "programCode": "002472",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.03515625
+    },
+    {
+      "programCode": "002472",
+      "order": 2,
+      "value": 1,
+      "confidence": 0.006510416666666664
+    },
+    {
+      "programCode": "003012",
+      "order": 1,
+      "value": 1,
+      "confidence": 0.006510416666666664
+    },
+    {
+      "programCode": "003012",
+      "order": 2,
+      "value": 13,
+      "confidence": 0.024739583333333332
+    },
+    {
+      "programCode": "003062",
+      "order": 1,
+      "value": 45,
+      "confidence": 0.14713541666666666
+    },
+    {
+      "programCode": "003062",
+      "order": 2,
+      "value": 12,
+      "confidence": 0.024739583333333332
+    },
+    {
+      "programCode": "003062",
+      "order": 3,
+      "value": 11,
+      "confidence": 0.044270833333333336
+    },
+    {
+      "programCode": "003082",
+      "order": 1,
+      "value": 40,
+      "confidence": 0.2265625
+    },
+    {
+      "programCode": "003082",
+      "order": 2,
+      "value": 44,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "003082",
+      "order": 3,
+      "value": 12,
+      "confidence": 0.0390625
+    },
+    {
+      "programCode": "003122",
+      "order": 1,
+      "value": 10,
+      "confidence": 0.03125
+    },
+    {
+      "programCode": "003122",
+      "order": 2,
+      "value": 11,
+      "confidence": 0.044270833333333336
+    },
+    {
+      "programCode": "003142",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.044270833333333336
+    },
+    {
+      "programCode": "003142",
+      "order": 2,
+      "value": 12,
+      "confidence": 0.024739583333333332
+    },
+    {
+      "programCode": "003152",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.0078125
+    },
+    {
+      "programCode": "003152",
+      "order": 2,
+      "value": 10,
+      "confidence": 0.0390625
+    },
+    {
+      "programCode": "003152",
+      "order": 3,
+      "value": 43,
+      "confidence": 0.0625
+    },
+    {
+      "programCode": "003152",
+      "order": 4,
+      "value": 10,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "003162",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.044270833333333336
+    },
+    {
+      "programCode": "003162",
+      "order": 2,
+      "value": 11,
+      "confidence": 0.040364583333333336
+    },
+    {
+      "programCode": "003162",
+      "order": 3,
+      "value": 45,
+      "confidence": 0.14583333333333334
+    },
+    {
+      "programCode": "003162",
+      "order": 4,
+      "value": 11,
+      "confidence": 0.033854166666666664
+    },
+    {
+      "programCode": "003172",
+      "order": 1,
+      "value": 12,
+      "confidence": 0.0625
+    },
+    {
+      "programCode": "003172",
+      "order": 2,
+      "value": 44,
+      "confidence": 0.2578125
+    },
+    {
+      "programCode": "003172",
+      "order": 3,
+      "value": 10,
+      "confidence": 0.06770833333333333
+    },
+    {
+      "programCode": "003192",
+      "order": 1,
+      "value": 21,
+      "confidence": 0.07161458333333333
+    },
+    {
+      "programCode": "003192",
+      "order": 2,
+      "value": 34,
+      "confidence": 0.05859375
+    },
+    {
+      "programCode": "003242",
+      "order": 1,
+      "value": 6,
+      "confidence": 0.02473958333333337
+    },
+    {
+      "programCode": "003252",
+      "order": 1,
+      "value": 25,
+      "confidence": 0.09374999999999999
+    },
+    {
+      "programCode": "003252",
+      "order": 2,
+      "value": 49,
+      "confidence": 0.24088541666666666
+    },
+    {
+      "programCode": "003262",
+      "order": 1,
+      "value": 44,
+      "confidence": 0.009114583333333315
+    },
+    {
+      "programCode": "003262",
+      "order": 2,
+      "value": 25,
+      "confidence": 0.0859375
+    },
+    {
+      "programCode": "003262",
+      "order": 3,
+      "value": 48,
+      "confidence": 0.0703125
+    },
+    {
+      "programCode": "003262",
+      "order": 4,
+      "value": 77,
+      "confidence": 0.04947916666666667
+    },
+    {
+      "programCode": "003302",
+      "order": 1,
+      "value": 8,
+      "confidence": 0.05208333333333333
+    },
+    {
+      "programCode": "003302",
+      "order": 2,
+      "value": 9,
+      "confidence": 0.22265625
+    },
+    {
+      "programCode": "003302",
+      "order": 3,
+      "value": 47,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "003312",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.028645833333333332
+    },
+    {
+      "programCode": "003312",
+      "order": 2,
+      "value": 49,
+      "confidence": 0.01302083333333337
+    },
+    {
+      "programCode": "003312",
+      "order": 3,
+      "value": 22,
+      "confidence": 0.1640625
+    },
+    {
+      "programCode": "003322",
+      "order": 1,
+      "value": 28,
+      "confidence": 0.08203125
+    },
+    {
+      "programCode": "003322",
+      "order": 2,
+      "value": 11,
+      "confidence": 0.0078125
+    },
+    {
+      "programCode": "003372",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.028645833333333332
+    },
+    {
+      "programCode": "003372",
+      "order": 2,
+      "value": 20,
+      "confidence": 0.15234375
+    },
+    {
+      "programCode": "003402",
+      "order": 1,
+      "value": 8,
+      "confidence": 0.05208333333333333
+    },
+    {
+      "programCode": "003402",
+      "order": 2,
+      "value": 12,
+      "confidence": 0.09765625
+    },
+    {
+      "programCode": "003402",
+      "order": 3,
+      "value": 38,
+      "confidence": 0.0625
+    },
+    {
+      "programCode": "003412",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.03385416666666667
+    },
+    {
+      "programCode": "003412",
+      "order": 2,
+      "value": 8,
+      "confidence": 0.049479166666666664
+    },
+    {
+      "programCode": "003442",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.0078125
+    },
+    {
+      "programCode": "003442",
+      "order": 2,
+      "value": 39,
+      "confidence": 0.05859375
+    },
+    {
+      "programCode": "004032",
+      "order": 1,
+      "value": 12,
+      "confidence": 0.005208333333333333
+    },
+    {
+      "programCode": "004032",
+      "order": 2,
+      "value": 11,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "004052",
+      "order": 1,
+      "value": 9,
+      "confidence": 0.22916666666666666
+    },
+    {
+      "programCode": "004052",
+      "order": 2,
+      "value": 18,
+      "confidence": 0.061197916666666664
+    },
+    {
+      "programCode": "004082",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.03515625
+    },
+    {
+      "programCode": "004082",
+      "order": 2,
+      "value": 12,
+      "confidence": 0.005208333333333334
+    },
+    {
+      "programCode": "004092",
+      "order": 1,
+      "value": 44,
+      "confidence": 0.2578125
+    },
+    {
+      "programCode": "004092",
+      "order": 2,
+      "value": 28,
+      "confidence": 0.08463541666666666
+    },
+    {
+      "programCode": "004102",
+      "order": 1,
+      "value": 6,
+      "confidence": 0.02473958333333337
+    },
+    {
+      "programCode": "004102",
+      "order": 2,
+      "value": 51,
+      "confidence": 0.0390625
+    },
+    {
+      "programCode": "004122",
+      "order": 1,
+      "value": 26,
+      "confidence": 0.15234375
+    },
+    {
+      "programCode": "004122",
+      "order": 2,
+      "value": 25,
+      "confidence": 0.13671875
+    },
+    {
+      "programCode": "004132",
+      "order": 1,
+      "value": 54,
+      "confidence": 0.09635416666666666
+    },
+    {
+      "programCode": "004152",
+      "order": 1,
+      "value": 24,
+      "confidence": 0.13151041666666666
+    },
+    {
+      "programCode": "004152",
+      "order": 2,
+      "value": 23,
+      "confidence": 0.0703125
+    },
+    {
+      "programCode": "004152",
+      "order": 3,
+      "value": 49,
+      "confidence": 0.23046875
+    },
+    {
+      "programCode": "004172",
+      "order": 1,
+      "value": 49,
+      "confidence": 0.23046875
+    },
+    {
+      "programCode": "004172",
+      "order": 2,
+      "value": 13,
+      "confidence": 0.07161458333333333
+    },
+    {
+      "programCode": "004172",
+      "order": 3,
+      "value": 14,
+      "confidence": 0.04296875
+    },
+    {
+      "programCode": "004192",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "004192",
+      "order": 2,
+      "value": 25,
+      "confidence": 0.07552083333333334
+    },
+    {
+      "programCode": "004192",
+      "order": 3,
+      "value": 51,
+      "confidence": 0.0625
+    },
+    {
+      "programCode": "004202",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.0078125
+    },
+    {
+      "programCode": "004202",
+      "order": 2,
+      "value": 22,
+      "confidence": 0.1328125
+    },
+    {
+      "programCode": "004202",
+      "order": 3,
+      "value": 49,
+      "confidence": 0.23307291666666666
+    },
+    {
+      "programCode": "004212",
+      "order": 1,
+      "value": 46,
+      "confidence": 0.18229166666666666
+    },
+    {
+      "programCode": "004212",
+      "order": 2,
+      "value": 11,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "004212",
+      "order": 3,
+      "value": 23,
+      "confidence": 0.04296875
+    },
+    {
+      "programCode": "004212",
+      "order": 4,
+      "value": 12,
+      "confidence": 0.08203125
+    },
+    {
+      "programCode": "004222",
+      "order": 1,
+      "value": 48,
+      "confidence": 0.1328125
+    },
+    {
+      "programCode": "004232",
+      "order": 1,
+      "value": 39,
+      "confidence": 0.07161458333333333
+    },
+    {
+      "programCode": "004242",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.028645833333333332
+    },
+    {
+      "programCode": "004262",
+      "order": 1,
+      "value": 22,
+      "confidence": 0.14973958333333334
+    },
+    {
+      "programCode": "004262",
+      "order": 2,
+      "value": 10,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "004282",
+      "order": 1,
+      "value": 39,
+      "confidence": 0.059895833333333336
+    },
+    {
+      "programCode": "004282",
+      "order": 2,
+      "value": 14,
+      "confidence": 0.09375
+    },
+    {
+      "programCode": "004302",
+      "order": 1,
+      "value": 14,
+      "confidence": 0.09505208333333333
+    },
+    {
+      "programCode": "004302",
+      "order": 2,
+      "value": 15,
+      "confidence": 0.0703125
+    },
+    {
+      "programCode": "004302",
+      "order": 3,
+      "value": 29,
+      "confidence": 0.17317708333333334
+    },
+    {
+      "programCode": "004312",
+      "order": 1,
+      "value": 13,
+      "confidence": 0.08203125
+    },
+    {
+      "programCode": "004312",
+      "order": 2,
+      "value": 13,
+      "confidence": 0.0390625
+    },
+    {
+      "programCode": "004312",
+      "order": 3,
+      "value": 21,
+      "confidence": 0.0013020833333333356
+    },
+    {
+      "programCode": "004312",
+      "order": 4,
+      "value": 56,
+      "confidence": 0.14583333333333334
+    },
+    {
+      "programCode": "004322",
+      "order": 1,
+      "value": 29,
+      "confidence": 0.15234375
+    },
+    {
+      "programCode": "004322",
+      "order": 2,
+      "value": 28,
+      "confidence": 0.03385416666666667
+    },
+    {
+      "programCode": "004322",
+      "order": 3,
+      "value": 58,
+      "confidence": 0.0625
+    },
+    {
+      "programCode": "004342",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.040364583333333336
+    },
+    {
+      "programCode": "004342",
+      "order": 2,
+      "value": 9,
+      "confidence": 0.23567708333333331
+    },
+    {
+      "programCode": "004352",
+      "order": 1,
+      "value": 14,
+      "confidence": 0.10026041666666667
+    },
+    {
+      "programCode": "004352",
+      "order": 2,
+      "value": 51,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "004362",
+      "order": 1,
+      "value": 49,
+      "confidence": 0.24088541666666666
+    },
+    {
+      "programCode": "004362",
+      "order": 2,
+      "value": 13,
+      "confidence": 0.06770833333333333
+    },
+    {
+      "programCode": "004362",
+      "order": 3,
+      "value": 13,
+      "confidence": 0.06901041666666667
+    },
+    {
+      "programCode": "004372",
+      "order": 1,
+      "value": 15,
+      "confidence": 0.09244791666666667
+    },
+    {
+      "programCode": "004372",
+      "order": 2,
+      "value": 54,
+      "confidence": 0.14583333333333334
+    },
+    {
+      "programCode": "004372",
+      "order": 3,
+      "value": 14,
+      "confidence": 0.03515625
+    },
+    {
+      "programCode": "004472",
+      "order": 1,
+      "value": 50,
+      "confidence": 0.14583333333333334
+    },
+    {
+      "programCode": "004482",
+      "order": 1,
+      "value": 22,
+      "confidence": 0.16015625
+    },
+    {
+      "programCode": "004482",
+      "order": 2,
+      "value": 11,
+      "confidence": 0.0078125
+    },
+    {
+      "programCode": "004492",
+      "order": 1,
+      "value": 49,
+      "confidence": 0.24739583333333334
+    },
+    {
+      "programCode": "004522",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.0390625
+    },
+    {
+      "programCode": "004522",
+      "order": 2,
+      "value": 97,
+      "confidence": 0.014322916666666685
+    },
+    {
+      "programCode": "004522",
+      "order": 3,
+      "value": 18,
+      "confidence": 0.009114583333333334
+    },
+    {
+      "programCode": "004522",
+      "order": 4,
+      "value": 12,
+      "confidence": 0.07291666666666667
+    },
+    {
+      "programCode": "005012",
+      "order": 1,
+      "value": 10,
+      "confidence": 0.014322916666666666
+    },
+    {
+      "programCode": "005012",
+      "order": 2,
+      "value": 12,
+      "confidence": 0.006510416666666667
+    },
+    {
+      "programCode": "005082",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.033854166666666664
+    },
+    {
+      "programCode": "005082",
+      "order": 2,
+      "value": 10,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "005102",
+      "order": 1,
+      "value": 77,
+      "confidence": 0.0078125
+    },
+    {
+      "programCode": "005142",
+      "order": 1,
+      "value": 31,
+      "confidence": 0.01171875
+    },
+    {
+      "programCode": "005212",
+      "order": 1,
+      "value": 8,
+      "confidence": 0.08854166666666666
+    },
+    {
+      "programCode": "005212",
+      "order": 2,
+      "value": 8,
+      "confidence": 0.07161458333333331
+    },
+    {
+      "programCode": "006032",
+      "order": 1,
+      "value": 32,
+      "confidence": 0.05859375
+    },
+    {
+      "programCode": "006032",
+      "order": 2,
+      "value": 13,
+      "confidence": 0.06901041666666667
+    },
+    {
+      "programCode": "006032",
+      "order": 3,
+      "value": 12,
+      "confidence": 0.005208333333333333
+    },
+    {
+      "programCode": "006052",
+      "order": 1,
+      "value": 39,
+      "confidence": 0.059895833333333336
+    },
+    {
+      "programCode": "006052",
+      "order": 2,
+      "value": 13,
+      "confidence": 0.06901041666666667
+    },
+    {
+      "programCode": "006092",
+      "order": 1,
+      "value": 12,
+      "confidence": 0.10026041666666667
+    },
+    {
+      "programCode": "006092",
+      "order": 2,
+      "value": 22,
+      "confidence": 0.14713541666666666
+    },
+    {
+      "programCode": "006092",
+      "order": 3,
+      "value": 48,
+      "confidence": 0.07942708333333333
+    },
+    {
+      "programCode": "006112",
+      "order": 1,
+      "value": 12,
+      "confidence": 0.10026041666666667
+    },
+    {
+      "programCode": "006112",
+      "order": 2,
+      "value": 21,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "006112",
+      "order": 3,
+      "value": 46,
+      "confidence": 0.21484375
+    },
+    {
+      "programCode": "006192",
+      "order": 1,
+      "value": 12,
+      "confidence": 0.07161458333333333
+    },
+    {
+      "programCode": "006192",
+      "order": 2,
+      "value": 12,
+      "confidence": 0.0703125
+    },
+    {
+      "programCode": "006192",
+      "order": 3,
+      "value": 50,
+      "confidence": 0.09635416666666666
+    },
+    {
+      "programCode": "006222",
+      "order": 1,
+      "value": 39,
+      "confidence": 0.0078125
+    },
+    {
+      "programCode": "006222",
+      "order": 2,
+      "value": 26,
+      "confidence": 0.15234375
+    },
+    {
+      "programCode": "006222",
+      "order": 3,
+      "value": 14,
+      "confidence": 0.10026041666666667
+    },
+    {
+      "programCode": "006232",
+      "order": 1,
+      "value": 41,
+      "confidence": 0.006510416666666664
+    },
+    {
+      "programCode": "006232",
+      "order": 2,
+      "value": 791,
+      "confidence": 0.006510416666666685
+    },
+    {
+      "programCode": "006242",
+      "order": 1,
+      "value": 27,
+      "confidence": 0.14322916666666666
+    },
+    {
+      "programCode": "006242",
+      "order": 2,
+      "value": 51,
+      "confidence": 0.005208333333333334
+    },
+    {
+      "programCode": "006252",
+      "order": 1,
+      "value": 23,
+      "confidence": 0.0078125
+    },
+    {
+      "programCode": "006252",
+      "order": 2,
+      "value": 47,
+      "confidence": 0.13671875
+    },
+    {
+      "programCode": "006362",
+      "order": 1,
+      "value": 12,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "006362",
+      "order": 2,
+      "value": 26,
+      "confidence": 0.13020833333333331
+    },
+    {
+      "programCode": "006382",
+      "order": 1,
+      "value": 14,
+      "confidence": 0.0078125
+    },
+    {
+      "programCode": "006382",
+      "order": 2,
+      "value": 27,
+      "confidence": 0.13802083333333331
+    },
+    {
+      "programCode": "006382",
+      "order": 3,
+      "value": 55,
+      "confidence": 0.11588541666666666
+    },
+    {
+      "programCode": "006412",
+      "order": 1,
+      "value": 48,
+      "confidence": 0.08984375
+    },
+    {
+      "programCode": "006412",
+      "order": 2,
+      "value": 12,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "006422",
+      "order": 1,
+      "value": 48,
+      "confidence": 0.1328125
+    },
+    {
+      "programCode": "006422",
+      "order": 2,
+      "value": 12,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "006442",
+      "order": 1,
+      "value": 49,
+      "confidence": 0.24088541666666666
+    },
+    {
+      "programCode": "006442",
+      "order": 2,
+      "value": 11,
+      "confidence": 0.0078125
+    },
+    {
+      "programCode": "007112",
+      "order": 1,
+      "value": 7,
+      "confidence": 0.12239583333333333
+    },
+    {
+      "programCode": "007112",
+      "order": 2,
+      "value": 44,
+      "confidence": 0
+    },
+    {
+      "programCode": "007112",
+      "order": 3,
+      "value": 11,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "007222",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.07682291666666667
+    },
+    {
+      "programCode": "007222",
+      "order": 2,
+      "value": 8,
+      "confidence": 0.05208333333333333
+    },
+    {
+      "programCode": "008022",
+      "order": 1,
+      "value": 1,
+      "confidence": 0
+    },
+    {
+      "programCode": "008022",
+      "order": 2,
+      "value": 47,
+      "confidence": 0.01302083333333337
+    },
+    {
+      "programCode": "008032",
+      "order": 1,
+      "value": 1,
+      "confidence": 0.006510416666666664
+    },
+    {
+      "programCode": "008032",
+      "order": 2,
+      "value": 47,
+      "confidence": 0.0013020833333333148
+    },
+    {
+      "programCode": "008052",
+      "order": 1,
+      "value": 15,
+      "confidence": 0.057291666666666664
+    },
+    {
+      "programCode": "008052",
+      "order": 2,
+      "value": 11,
+      "confidence": 0.03125
+    },
+    {
+      "programCode": "008072",
+      "order": 1,
+      "value": 1,
+      "confidence": 0.006510416666666664
+    },
+    {
+      "programCode": "008072",
+      "order": 2,
+      "value": 8,
+      "confidence": 0.026041666666666664
+    },
+    {
+      "programCode": "008092",
+      "order": 1,
+      "value": 28,
+      "confidence": 0.08203125
+    },
+    {
+      "programCode": "008102",
+      "order": 1,
+      "value": 31,
+      "confidence": 0.055989583333333336
+    },
+    {
+      "programCode": "008122",
+      "order": 1,
+      "value": 47,
+      "confidence": 0.014322916666666657
+    },
+    {
+      "programCode": "008122",
+      "order": 2,
+      "value": 21,
+      "confidence": 0.006510416666666668
+    },
+    {
+      "programCode": "008132",
+      "order": 1,
+      "value": 47,
+      "confidence": 0.006510416666666657
+    },
+    {
+      "programCode": "008132",
+      "order": 2,
+      "value": 10,
+      "confidence": 0.06770833333333333
+    },
+    {
+      "programCode": "008192",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "008202",
+      "order": 1,
+      "value": 20,
+      "confidence": 0.15234375
+    },
+    {
+      "programCode": "008212",
+      "order": 1,
+      "value": 21,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "008242",
+      "order": 1,
+      "value": 17,
+      "confidence": 0.006510416666666667
+    },
+    {
+      "programCode": "008262",
+      "order": 1,
+      "value": null,
+      "confidence": 1
+    },
+    {
+      "programCode": "008262",
+      "order": 2,
+      "value": 18,
+      "confidence": 0.002604166666666667
+    },
+    {
+      "programCode": "008262",
+      "order": 3,
+      "value": 8,
+      "confidence": 0.11979166666666667
+    },
+    {
+      "programCode": "008272",
+      "order": 1,
+      "value": 18,
+      "confidence": 0.07161458333333334
+    },
+    {
+      "programCode": "008332",
+      "order": 1,
+      "value": 31,
+      "confidence": 0.009114583333333334
+    },
+    {
+      "programCode": "008352",
+      "order": 1,
+      "value": 21,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "009012",
+      "order": 1,
+      "value": 10,
+      "confidence": 0.03125
+    },
+    {
+      "programCode": "009012",
+      "order": 2,
+      "value": 23,
+      "confidence": 0.06640625
+    },
+    {
+      "programCode": "009162",
+      "order": 1,
+      "value": 1,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "009162",
+      "order": 2,
+      "value": 26,
+      "confidence": 0.17708333333333334
+    },
+    {
+      "programCode": "009172",
+      "order": 1,
+      "value": 26,
+      "confidence": 0.17317708333333334
+    },
+    {
+      "programCode": "009182",
+      "order": 1,
+      "value": 17,
+      "confidence": 0.006510416666666657
+    },
+    {
+      "programCode": "009182",
+      "order": 2,
+      "value": 26,
+      "confidence": 0.18098958333333334
+    },
+    {
+      "programCode": "009202",
+      "order": 1,
+      "value": 6,
+      "confidence": 0.20572916666666666
+    },
+    {
+      "programCode": "009202",
+      "order": 2,
+      "value": 11,
+      "confidence": 0.002604166666666666
+    },
+    {
+      "programCode": "009242",
+      "order": 1,
+      "value": 47,
+      "confidence": 0.009114583333333315
+    },
+    {
+      "programCode": "009242",
+      "order": 2,
+      "value": 11,
+      "confidence": 0.0078125
+    },
+    {
+      "programCode": "009252",
+      "order": 1,
+      "value": 1,
+      "confidence": 0.0013020833333333356
+    },
+    {
+      "programCode": "009252",
+      "order": 2,
+      "value": 19,
+      "confidence": 0.055989583333333336
+    },
+    {
+      "programCode": "009272",
+      "order": 1,
+      "value": 1,
+      "confidence": 0.0013020833333333356
+    },
+    {
+      "programCode": "009292",
+      "order": 1,
+      "value": 24,
+      "confidence": 0.15364583333333334
+    },
+    {
+      "programCode": "009332",
+      "order": 1,
+      "value": 1,
+      "confidence": 0.09765625
+    },
+    {
+      "programCode": "009332",
+      "order": 2,
+      "value": 8,
+      "confidence": 0.03906250000000001
+    },
+    {
+      "programCode": "009372",
+      "order": 1,
+      "value": 72,
+      "confidence": 0.0078125
+    },
+    {
+      "programCode": "009382",
+      "order": 1,
+      "value": 772,
+      "confidence": 0.015625
+    },
+    {
+      "programCode": "011012",
+      "order": 1,
+      "value": 12,
+      "confidence": 0.009114583333333334
+    },
+    {
+      "programCode": "011012",
+      "order": 2,
+      "value": 11,
+      "confidence": 0.04296875
+    },
+    {
+      "programCode": "011042",
+      "order": 1,
+      "value": 49,
+      "confidence": 0.2421875
+    },
+    {
+      "programCode": "011052",
+      "order": 1,
+      "value": 12,
+      "confidence": 0.009114583333333334
+    },
+    {
+      "programCode": "011052",
+      "order": 2,
+      "value": 11,
+      "confidence": 0.040364583333333336
+    },
+    {
+      "programCode": "011052",
+      "order": 3,
+      "value": 13,
+      "confidence": 0.06901041666666667
+    },
+    {
+      "programCode": "011072",
+      "order": 1,
+      "value": 38,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "011072",
+      "order": 2,
+      "value": 14,
+      "confidence": 0.09505208333333333
+    },
+    {
+      "programCode": "011092",
+      "order": 1,
+      "value": 18,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "011092",
+      "order": 2,
+      "value": 13,
+      "confidence": 0.05859375
+    },
+    {
+      "programCode": "011112",
+      "order": 1,
+      "value": 12,
+      "confidence": 0.005208333333333333
+    },
+    {
+      "programCode": "011112",
+      "order": 2,
+      "value": 23,
+      "confidence": 0.07291666666666667
+    },
+    {
+      "programCode": "011202",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.0078125
+    },
+    {
+      "programCode": "011202",
+      "order": 2,
+      "value": 12,
+      "confidence": 0.09244791666666667
+    },
+    {
+      "programCode": "011202",
+      "order": 3,
+      "value": 13,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "011212",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "011212",
+      "order": 2,
+      "value": 27,
+      "confidence": 0.17708333333333334
+    },
+    {
+      "programCode": "011232",
+      "order": 1,
+      "value": 52,
+      "confidence": 0.14453125
+    },
+    {
+      "programCode": "011242",
+      "order": 1,
+      "value": 52,
+      "confidence": 0.14583333333333334
+    },
+    {
+      "programCode": "011272",
+      "order": 1,
+      "value": 7,
+      "confidence": 0.03515625
+    },
+    {
+      "programCode": "011272",
+      "order": 2,
+      "value": 52,
+      "confidence": 0.13671875
+    },
+    {
+      "programCode": "011292",
+      "order": 1,
+      "value": 25,
+      "confidence": 0.14453125
+    },
+    {
+      "programCode": "011292",
+      "order": 2,
+      "value": 25,
+      "confidence": 0.13932291666666669
+    },
+    {
+      "programCode": "011302",
+      "order": 1,
+      "value": 54,
+      "confidence": 0.14583333333333334
+    },
+    {
+      "programCode": "011322",
+      "order": 1,
+      "value": 14,
+      "confidence": 0.04296875
+    },
+    {
+      "programCode": "011322",
+      "order": 2,
+      "value": 21,
+      "confidence": 0.0013020833333333287
+    },
+    {
+      "programCode": "011342",
+      "order": 1,
+      "value": 27,
+      "confidence": 0.17578125
+    },
+    {
+      "programCode": "011342",
+      "order": 2,
+      "value": 21,
+      "confidence": 0.0013020833333333287
+    },
+    {
+      "programCode": "011402",
+      "order": 1,
+      "value": 51,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "011412",
+      "order": 1,
+      "value": 24,
+      "confidence": 0.17708333333333334
+    },
+    {
+      "programCode": "011462",
+      "order": 1,
+      "value": 37,
+      "confidence": 0.05859375
+    },
+    {
+      "programCode": "011482",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "011482",
+      "order": 2,
+      "value": 12,
+      "confidence": 0.005208333333333333
+    },
+    {
+      "programCode": "011492",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.0078125
+    },
+    {
+      "programCode": "011492",
+      "order": 2,
+      "value": 11,
+      "confidence": 0.03515625
+    },
+    {
+      "programCode": "011502",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.006510416666666666
+    },
+    {
+      "programCode": "012012",
+      "order": 1,
+      "value": 14,
+      "confidence": 0.07682291666666667
+    },
+    {
+      "programCode": "012012",
+      "order": 2,
+      "value": 13,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "012012",
+      "order": 3,
+      "value": 14,
+      "confidence": 0.07421875
+    },
+    {
+      "programCode": "012022",
+      "order": 1,
+      "value": 27,
+      "confidence": 0.16015625
+    },
+    {
+      "programCode": "012022",
+      "order": 2,
+      "value": 27,
+      "confidence": 0.15364583333333334
+    },
+    {
+      "programCode": "012022",
+      "order": 3,
+      "value": 56,
+      "confidence": 0.14583333333333334
+    },
+    {
+      "programCode": "012032",
+      "order": 1,
+      "value": 14,
+      "confidence": 0.09375
+    },
+    {
+      "programCode": "012032",
+      "order": 2,
+      "value": 27,
+      "confidence": 0.16145833333333331
+    },
+    {
+      "programCode": "012032",
+      "order": 3,
+      "value": 15,
+      "confidence": 0.06510416666666666
+    },
+    {
+      "programCode": "012042",
+      "order": 1,
+      "value": 14,
+      "confidence": 0.03515625
+    },
+    {
+      "programCode": "012042",
+      "order": 2,
+      "value": 26,
+      "confidence": 0.13020833333333331
+    },
+    {
+      "programCode": "012042",
+      "order": 3,
+      "value": 14,
+      "confidence": 0.037760416666666664
+    },
+    {
+      "programCode": "012062",
+      "order": 1,
+      "value": 20,
+      "confidence": 0.15234375
+    },
+    {
+      "programCode": "012082",
+      "order": 1,
+      "value": 7,
+      "confidence": 0.13020833333333331
+    },
+    {
+      "programCode": "013022",
+      "order": 1,
+      "value": 27,
+      "confidence": 0.1484375
+    },
+    {
+      "programCode": "013022",
+      "order": 2,
+      "value": 15,
+      "confidence": 0.03125
+    },
+    {
+      "programCode": "013092",
+      "order": 1,
+      "value": 23,
+      "confidence": 0.04296875
+    },
+    {
+      "programCode": "013092",
+      "order": 2,
+      "value": 10,
+      "confidence": 0.05859375
+    },
+    {
+      "programCode": "013092",
+      "order": 3,
+      "value": 41,
+      "confidence": 0.006510416666666667
+    },
+    {
+      "programCode": "013102",
+      "order": 1,
+      "value": 23,
+      "confidence": 0.002604166666666668
+    },
+    {
+      "programCode": "013102",
+      "order": 2,
+      "value": 11,
+      "confidence": 0.009114583333333334
+    },
+    {
+      "programCode": "013102",
+      "order": 3,
+      "value": 41,
+      "confidence": 0.0078125
+    },
+    {
+      "programCode": "013112",
+      "order": 1,
+      "value": 42,
+      "confidence": 0.16927083333333334
+    },
+    {
+      "programCode": "013122",
+      "order": 1,
+      "value": 7,
+      "confidence": 0.054687499999999986
+    },
+    {
+      "programCode": "013142",
+      "order": 1,
+      "value": 10,
+      "confidence": 0.006510416666666667
+    },
+    {
+      "programCode": "013142",
+      "order": 2,
+      "value": 11,
+      "confidence": 0.0078125
+    },
+    {
+      "programCode": "013142",
+      "order": 3,
+      "value": 9,
+      "confidence": 0.22656250000000003
+    },
+    {
+      "programCode": "013202",
+      "order": 1,
+      "value": 17,
+      "confidence": 0.029947916666666668
+    },
+    {
+      "programCode": "013222",
+      "order": 1,
+      "value": 33,
+      "confidence": 0
+    },
+    {
+      "programCode": "013222",
+      "order": 2,
+      "value": 12,
+      "confidence": 0.03125
+    },
+    {
+      "programCode": "013232",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.006510416666666666
+    },
+    {
+      "programCode": "013272",
+      "order": 1,
+      "value": 26,
+      "confidence": 0.15364583333333334
+    },
+    {
+      "programCode": "013272",
+      "order": 2,
+      "value": 12,
+      "confidence": 0.07161458333333333
+    },
+    {
+      "programCode": "013292",
+      "order": 1,
+      "value": 772,
+      "confidence": 0.015625
+    },
+    {
+      "programCode": "013322",
+      "order": 1,
+      "value": 22,
+      "confidence": 0.140625
+    },
+    {
+      "programCode": "013332",
+      "order": 1,
+      "value": 7,
+      "confidence": 0.05989583333333334
+    },
+    {
+      "programCode": "013342",
+      "order": 1,
+      "value": 711,
+      "confidence": 0.0013020833333333426
+    },
+    {
+      "programCode": "013362",
+      "order": 1,
+      "value": 41,
+      "confidence": 0.09765625
+    },
+    {
+      "programCode": "013372",
+      "order": 1,
+      "value": 36,
+      "confidence": 0.05859375
+    },
+    {
+      "programCode": "013382",
+      "order": 1,
+      "value": 34,
+      "confidence": 0.0859375
+    },
+    {
+      "programCode": "013392",
+      "order": 1,
+      "value": 31,
+      "confidence": 0.05859375
+    },
+    {
+      "programCode": "013402",
+      "order": 1,
+      "value": 14,
+      "confidence": 0.048177083333333336
+    },
+    {
+      "programCode": "013402",
+      "order": 2,
+      "value": 58,
+      "confidence": 0.10677083333333333
+    },
+    {
+      "programCode": "013412",
+      "order": 1,
+      "value": 58,
+      "confidence": 0.0703125
+    },
+    {
+      "programCode": "013412",
+      "order": 2,
+      "value": 7,
+      "confidence": 0.05989583333333334
+    },
+    {
+      "programCode": "013432",
+      "order": 1,
+      "value": 13,
+      "confidence": 0.07291666666666667
+    },
+    {
+      "programCode": "013432",
+      "order": 2,
+      "value": 55,
+      "confidence": 0.14973958333333334
+    },
+    {
+      "programCode": "013442",
+      "order": 1,
+      "value": 15,
+      "confidence": 0.03645833333333333
+    },
+    {
+      "programCode": "013442",
+      "order": 2,
+      "value": 29,
+      "confidence": 0.15104166666666666
+    },
+    {
+      "programCode": "013442",
+      "order": 3,
+      "value": 59,
+      "confidence": 0.13671875
+    },
+    {
+      "programCode": "013462",
+      "order": 1,
+      "value": 21,
+      "confidence": 0.029947916666666668
+    },
+    {
+      "programCode": "013462",
+      "order": 2,
+      "value": 35,
+      "confidence": 0
+    },
+    {
+      "programCode": "013502",
+      "order": 1,
+      "value": 13,
+      "confidence": 0.03645833333333333
+    },
+    {
+      "programCode": "013502",
+      "order": 2,
+      "value": 38,
+      "confidence": 0
+    },
+    {
+      "programCode": "013512",
+      "order": 1,
+      "value": 34,
+      "confidence": 0.061197916666666664
+    },
+    {
+      "programCode": "013512",
+      "order": 2,
+      "value": 24,
+      "confidence": 0.15364583333333334
+    },
+    {
+      "programCode": "013522",
+      "order": 1,
+      "value": null,
+      "confidence": 1
+    },
+    {
+      "programCode": "013532",
+      "order": 1,
+      "value": 29,
+      "confidence": 0.16796875
+    },
+    {
+      "programCode": "013532",
+      "order": 2,
+      "value": 55,
+      "confidence": 0.14973958333333334
+    },
+    {
+      "programCode": "013542",
+      "order": 1,
+      "value": 37,
+      "confidence": 0.033854166666666664
+    },
+    {
+      "programCode": "013552",
+      "order": 1,
+      "value": 15,
+      "confidence": 0.07552083333333333
+    },
+    {
+      "programCode": "013552",
+      "order": 2,
+      "value": null,
+      "confidence": 1
+    },
+    {
+      "programCode": "014152",
+      "order": 1,
+      "value": 7,
+      "confidence": 0.03515625
+    },
+    {
+      "programCode": "014152",
+      "order": 2,
+      "value": 7,
+      "confidence": 0.10416666666666667
+    },
+    {
+      "programCode": "014192",
+      "order": 1,
+      "value": 4,
+      "confidence": 0.23828125
+    },
+    {
+      "programCode": "014192",
+      "order": 2,
+      "value": null,
+      "confidence": 1
+    },
+    {
+      "programCode": "014202",
+      "order": 1,
+      "value": null,
+      "confidence": 1
+    },
+    {
+      "programCode": "014202",
+      "order": 2,
+      "value": null,
+      "confidence": 1
+    },
+    {
+      "programCode": "014232",
+      "order": 1,
+      "value": 5,
+      "confidence": 0.03515625
+    },
+    {
+      "programCode": "014232",
+      "order": 2,
+      "value": 10,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "014242",
+      "order": 1,
+      "value": 5,
+      "confidence": 0.03515625
+    },
+    {
+      "programCode": "014242",
+      "order": 2,
+      "value": 4,
+      "confidence": 0.23567708333333331
+    },
+    {
+      "programCode": "014282",
+      "order": 1,
+      "value": 8,
+      "confidence": 0.0013020833333333356
+    },
+    {
+      "programCode": "014282",
+      "order": 2,
+      "value": null,
+      "confidence": 1
+    },
+    {
+      "programCode": "014292",
+      "order": 1,
+      "value": 4,
+      "confidence": 0.23828125
+    },
+    {
+      "programCode": "014292",
+      "order": 2,
+      "value": null,
+      "confidence": 1
+    },
+    {
+      "programCode": "014292",
+      "order": 3,
+      "value": 1,
+      "confidence": 0.006510416666666664
+    },
+    {
+      "programCode": "014322",
+      "order": 1,
+      "value": 47,
+      "confidence": 0.009114583333333343
+    },
+    {
+      "programCode": "014342",
+      "order": 1,
+      "value": 47,
+      "confidence": 0.009114583333333343
+    },
+    {
+      "programCode": "014342",
+      "order": 2,
+      "value": 9,
+      "confidence": 0.20833333333333334
+    },
+    {
+      "programCode": "014352",
+      "order": 1,
+      "value": 47,
+      "confidence": 0.006510416666666657
+    },
+    {
+      "programCode": "014352",
+      "order": 2,
+      "value": 9,
+      "confidence": 0.2578125
+    },
+    {
+      "programCode": "014352",
+      "order": 3,
+      "value": 9,
+      "confidence": 0.1953125
+    },
+    {
+      "programCode": "015042",
+      "order": 1,
+      "value": 26,
+      "confidence": 0.16015625
+    },
+    {
+      "programCode": "015052",
+      "order": 1,
+      "value": 38,
+      "confidence": 0.05859375
+    },
+    {
+      "programCode": "015092",
+      "order": 1,
+      "value": 25,
+      "confidence": 0.13932291666666669
+    },
+    {
+      "programCode": "015112",
+      "order": 1,
+      "value": 27,
+      "confidence": 0.15234375
+    },
+    {
+      "programCode": "015142",
+      "order": 1,
+      "value": 36,
+      "confidence": 0.048177083333333336
+    },
+    {
+      "programCode": "015172",
+      "order": 1,
+      "value": 32,
+      "confidence": 0.06640625
+    },
+    {
+      "programCode": "015172",
+      "order": 2,
+      "value": 7,
+      "confidence": 0.09765625
+    },
+    {
+      "programCode": "015192",
+      "order": 1,
+      "value": 22,
+      "confidence": 0.1640625
+    },
+    {
+      "programCode": "015192",
+      "order": 2,
+      "value": 8,
+      "confidence": 0.03515625
+    },
+    {
+      "programCode": "015252",
+      "order": 1,
+      "value": 47,
+      "confidence": 0.005208333333333315
+    },
+    {
+      "programCode": "015262",
+      "order": 1,
+      "value": 77,
+      "confidence": 0.006510416666666657
+    },
+    {
+      "programCode": "015262",
+      "order": 2,
+      "value": 47,
+      "confidence": 0.0390625
+    },
+    {
+      "programCode": "015262",
+      "order": 3,
+      "value": 26,
+      "confidence": 0.171875
+    },
+    {
+      "programCode": "015282",
+      "order": 1,
+      "value": 40,
+      "confidence": 0.2421875
+    },
+    {
+      "programCode": "015292",
+      "order": 1,
+      "value": 42,
+      "confidence": 0.17708333333333334
+    },
+    {
+      "programCode": "015302",
+      "order": 1,
+      "value": 25,
+      "confidence": 0.12630208333333334
+    },
+    {
+      "programCode": "015312",
+      "order": 1,
+      "value": 27,
+      "confidence": 0.16015625
+    },
+    {
+      "programCode": "015322",
+      "order": 1,
+      "value": 26,
+      "confidence": 0.12630208333333334
+    },
+    {
+      "programCode": "015332",
+      "order": 1,
+      "value": 35,
+      "confidence": 0.033854166666666664
+    },
+    {
+      "programCode": "015342",
+      "order": 1,
+      "value": 22,
+      "confidence": 0.12630208333333334
+    },
+    {
+      "programCode": "015492",
+      "order": 1,
+      "value": 24,
+      "confidence": 0.13020833333333331
+    },
+    {
+      "programCode": "015492",
+      "order": 2,
+      "value": 47,
+      "confidence": 0.0078125
+    },
+    {
+      "programCode": "016052",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.04296875
+    },
+    {
+      "programCode": "016052",
+      "order": 2,
+      "value": 17,
+      "confidence": 0.005208333333333333
+    },
+    {
+      "programCode": "016052",
+      "order": 3,
+      "value": 32,
+      "confidence": 0.07161458333333333
+    },
+    {
+      "programCode": "016062",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.033854166666666664
+    },
+    {
+      "programCode": "016062",
+      "order": 2,
+      "value": 17,
+      "confidence": 0.029947916666666668
+    },
+    {
+      "programCode": "016102",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.044270833333333336
+    },
+    {
+      "programCode": "016102",
+      "order": 2,
+      "value": 13,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "016112",
+      "order": 1,
+      "value": 35,
+      "confidence": 0.04296875
+    },
+    {
+      "programCode": "016122",
+      "order": 1,
+      "value": 45,
+      "confidence": 0.10026041666666666
+    },
+    {
+      "programCode": "016122",
+      "order": 2,
+      "value": 26,
+      "confidence": 0.15104166666666666
+    },
+    {
+      "programCode": "016132",
+      "order": 1,
+      "value": 47,
+      "confidence": 0.13671875
+    },
+    {
+      "programCode": "016132",
+      "order": 2,
+      "value": 26,
+      "confidence": 0.15364583333333334
+    },
+    {
+      "programCode": "016142",
+      "order": 1,
+      "value": 40,
+      "confidence": 0.18229166666666666
+    },
+    {
+      "programCode": "016142",
+      "order": 2,
+      "value": 25,
+      "confidence": 0.07552083333333333
+    },
+    {
+      "programCode": "016192",
+      "order": 1,
+      "value": 10,
+      "confidence": 0.10026041666666667
+    },
+    {
+      "programCode": "016192",
+      "order": 2,
+      "value": 11,
+      "confidence": 0.03125
+    },
+    {
+      "programCode": "016192",
+      "order": 3,
+      "value": 17,
+      "confidence": 0.006510416666666685
+    },
+    {
+      "programCode": "016232",
+      "order": 1,
+      "value": 44,
+      "confidence": 0.22395833333333334
+    },
+    {
+      "programCode": "016232",
+      "order": 2,
+      "value": 13,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "016232",
+      "order": 3,
+      "value": 13,
+      "confidence": 0.08203125
+    },
+    {
+      "programCode": "016232",
+      "order": 4,
+      "value": 12,
+      "confidence": 0.010416666666666666
+    },
+    {
+      "programCode": "016242",
+      "order": 1,
+      "value": 1,
+      "confidence": 0.006510416666666666
+    },
+    {
+      "programCode": "016242",
+      "order": 2,
+      "value": 41,
+      "confidence": 0.006510416666666668
+    },
+    {
+      "programCode": "016242",
+      "order": 3,
+      "value": 12,
+      "confidence": 0.07291666666666667
+    },
+    {
+      "programCode": "016242",
+      "order": 4,
+      "value": 11,
+      "confidence": 0.03125
+    },
+    {
+      "programCode": "016252",
+      "order": 1,
+      "value": null,
+      "confidence": 1
+    },
+    {
+      "programCode": "016252",
+      "order": 2,
+      "value": null,
+      "confidence": 1
+    },
+    {
+      "programCode": "016252",
+      "order": 3,
+      "value": null,
+      "confidence": 1
+    },
+    {
+      "programCode": "016252",
+      "order": 4,
+      "value": null,
+      "confidence": 1
+    },
+    {
+      "programCode": "016262",
+      "order": 1,
+      "value": 26,
+      "confidence": 0.16796875
+    },
+    {
+      "programCode": "016262",
+      "order": 2,
+      "value": 51,
+      "confidence": 0.005208333333333333
+    },
+    {
+      "programCode": "016262",
+      "order": 3,
+      "value": 24,
+      "confidence": 0.14322916666666669
+    },
+    {
+      "programCode": "016282",
+      "order": 1,
+      "value": 22,
+      "confidence": 0.17317708333333334
+    },
+    {
+      "programCode": "016282",
+      "order": 2,
+      "value": 33,
+      "confidence": 0.04296875
+    },
+    {
+      "programCode": "016292",
+      "order": 1,
+      "value": 22,
+      "confidence": 0.15364583333333334
+    },
+    {
+      "programCode": "016292",
+      "order": 2,
+      "value": 35,
+      "confidence": 0
+    },
+    {
+      "programCode": "016302",
+      "order": 1,
+      "value": 30,
+      "confidence": 0.014322916666666664
+    },
+    {
+      "programCode": "016312",
+      "order": 1,
+      "value": null,
+      "confidence": 1
+    },
+    {
+      "programCode": "016312",
+      "order": 2,
+      "value": 22,
+      "confidence": 0.1640625
+    },
+    {
+      "programCode": "016342",
+      "order": 1,
+      "value": 47,
+      "confidence": 0.005208333333333315
+    },
+    {
+      "programCode": "016362",
+      "order": 1,
+      "value": 45,
+      "confidence": 0.14973958333333334
+    },
+    {
+      "programCode": "016362",
+      "order": 2,
+      "value": 22,
+      "confidence": 0.1484375
+    },
+    {
+      "programCode": "016372",
+      "order": 1,
+      "value": 40,
+      "confidence": 0.2265625
+    },
+    {
+      "programCode": "016372",
+      "order": 2,
+      "value": 17,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "016382",
+      "order": 1,
+      "value": 36,
+      "confidence": 0.04296875
+    },
+    {
+      "programCode": "016382",
+      "order": 2,
+      "value": 16,
+      "confidence": 0.0625
+    },
+    {
+      "programCode": "016392",
+      "order": 1,
+      "value": 37,
+      "confidence": 0
+    },
+    {
+      "programCode": "016392",
+      "order": 2,
+      "value": 18,
+      "confidence": 0.055989583333333336
+    },
+    {
+      "programCode": "017112",
+      "order": 1,
+      "value": 7,
+      "confidence": 0.10677083333333333
+    },
+    {
+      "programCode": "017122",
+      "order": 1,
+      "value": 1,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "017162",
+      "order": 1,
+      "value": 10,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "017162",
+      "order": 2,
+      "value": 5,
+      "confidence": 0.09114583333333334
+    },
+    {
+      "programCode": "017242",
+      "order": 1,
+      "value": 10,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "017262",
+      "order": 1,
+      "value": null,
+      "confidence": 1
+    },
+    {
+      "programCode": "017262",
+      "order": 2,
+      "value": 8,
+      "confidence": 0.11979166666666667
+    },
+    {
+      "programCode": "017352",
+      "order": 1,
+      "value": null,
+      "confidence": 1
+    },
+    {
+      "programCode": "017362",
+      "order": 1,
+      "value": 10,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "017572",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.006510416666666657
+    },
+    {
+      "programCode": "018052",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "018072",
+      "order": 1,
+      "value": 21,
+      "confidence": 0.06901041666666667
+    },
+    {
+      "programCode": "018112",
+      "order": 1,
+      "value": 1,
+      "confidence": 0.006510416666666664
+    },
+    {
+      "programCode": "018192",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.0078125
+    },
+    {
+      "programCode": "018202",
+      "order": 1,
+      "value": null,
+      "confidence": 1
+    },
+    {
+      "programCode": "018202",
+      "order": 2,
+      "value": 9,
+      "confidence": 0.22135416666666666
+    },
+    {
+      "programCode": "018242",
+      "order": 1,
+      "value": 10,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "018262",
+      "order": 1,
+      "value": 4,
+      "confidence": 0.23567708333333331
+    },
+    {
+      "programCode": "018262",
+      "order": 2,
+      "value": null,
+      "confidence": 1
+    },
+    {
+      "programCode": "019012",
+      "order": 1,
+      "value": 22,
+      "confidence": 0.16927083333333334
+    },
+    {
+      "programCode": "019022",
+      "order": 1,
+      "value": 5,
+      "confidence": 0.12369791666666666
+    },
+    {
+      "programCode": "019032",
+      "order": 1,
+      "value": 22,
+      "confidence": 0.16927083333333334
+    },
+    {
+      "programCode": "019092",
+      "order": 1,
+      "value": 5,
+      "confidence": 0.14192708333333334
+    },
+    {
+      "programCode": "019092",
+      "order": 2,
+      "value": 11,
+      "confidence": 0.0078125
+    },
+    {
+      "programCode": "019112",
+      "order": 1,
+      "value": 3,
+      "confidence": 0.026041666666666668
+    },
+    {
+      "programCode": "019112",
+      "order": 2,
+      "value": 5,
+      "confidence": 0.040364583333333315
+    },
+    {
+      "programCode": "020012",
+      "order": 1,
+      "value": 13,
+      "confidence": 0.006510416666666667
+    },
+    {
+      "programCode": "020032",
+      "order": 1,
+      "value": 10,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "020052",
+      "order": 1,
+      "value": 21,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "020072",
+      "order": 1,
+      "value": 24,
+      "confidence": 0.16927083333333334
+    },
+    {
+      "programCode": "020112",
+      "order": 1,
+      "value": 32,
+      "confidence": 0.048177083333333336
+    },
+    {
+      "programCode": "020122",
+      "order": 1,
+      "value": 1,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "020132",
+      "order": 1,
+      "value": 22,
+      "confidence": 0.16927083333333334
+    },
+    {
+      "programCode": "020172",
+      "order": 1,
+      "value": 33,
+      "confidence": 0.016927083333333332
+    },
+    {
+      "programCode": "020182",
+      "order": 1,
+      "value": 10,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "020182",
+      "order": 2,
+      "value": 11,
+      "confidence": 0.03515625
+    },
+    {
+      "programCode": "020242",
+      "order": 1,
+      "value": 31,
+      "confidence": 0.01171875
+    },
+    {
+      "programCode": "020262",
+      "order": 1,
+      "value": 10,
+      "confidence": 0.036458333333333336
+    },
+    {
+      "programCode": "020282",
+      "order": 1,
+      "value": 47,
+      "confidence": 0.005208333333333315
+    },
+    {
+      "programCode": "020282",
+      "order": 2,
+      "value": 10,
+      "confidence": 0.036458333333333336
+    },
+    {
+      "programCode": "020302",
+      "order": 1,
+      "value": 77,
+      "confidence": 0.006510416666666657
+    },
+    {
+      "programCode": "020302",
+      "order": 2,
+      "value": 24,
+      "confidence": 0.15104166666666666
+    },
+    {
+      "programCode": "020312",
+      "order": 1,
+      "value": 23,
+      "confidence": 0.03255208333333333
+    },
+    {
+      "programCode": "020422",
+      "order": 1,
+      "value": 12,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "020422",
+      "order": 2,
+      "value": 10,
+      "confidence": 0.044270833333333336
+    },
+    {
+      "programCode": "020502",
+      "order": 1,
+      "value": 7,
+      "confidence": 0.13541666666666666
+    },
+    {
+      "programCode": "020502",
+      "order": 2,
+      "value": 11,
+      "confidence": 0.03515625
+    },
+    {
+      "programCode": "020512",
+      "order": 1,
+      "value": 36,
+      "confidence": 0.059895833333333336
+    },
+    {
+      "programCode": "020512",
+      "order": 2,
+      "value": 11,
+      "confidence": 0.04296875
+    },
+    {
+      "programCode": "020522",
+      "order": 1,
+      "value": 36,
+      "confidence": 0.08203125
+    },
+    {
+      "programCode": "020522",
+      "order": 2,
+      "value": 11,
+      "confidence": 0.033854166666666664
+    },
+    {
+      "programCode": "020532",
+      "order": 1,
+      "value": 7,
+      "confidence": 0.03515625
+    },
+    {
+      "programCode": "020532",
+      "order": 2,
+      "value": 18,
+      "confidence": 0.06640625
+    },
+    {
+      "programCode": "020582",
+      "order": 1,
+      "value": 18,
+      "confidence": 0.005208333333333333
+    },
+    {
+      "programCode": "020602",
+      "order": 1,
+      "value": 22,
+      "confidence": 0.14583333333333331
+    },
+    {
+      "programCode": "020612",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.028645833333333332
+    },
+    {
+      "programCode": "020632",
+      "order": 1,
+      "value": 19,
+      "confidence": 0.09635416666666667
+    },
+    {
+      "programCode": "020642",
+      "order": 1,
+      "value": 32,
+      "confidence": 0.09244791666666667
+    },
+    {
+      "programCode": "020712",
+      "order": 1,
+      "value": null,
+      "confidence": 1
+    },
+    {
+      "programCode": "021012",
+      "order": 1,
+      "value": 8,
+      "confidence": 0.023437500000000007
+    },
+    {
+      "programCode": "021012",
+      "order": 2,
+      "value": 47,
+      "confidence": 0.03125
+    },
+    {
+      "programCode": "021082",
+      "order": 1,
+      "value": 30,
+      "confidence": 0.07421875
+    },
+    {
+      "programCode": "021082",
+      "order": 2,
+      "value": 12,
+      "confidence": 0.09244791666666667
+    },
+    {
+      "programCode": "021092",
+      "order": 1,
+      "value": 47,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "021092",
+      "order": 2,
+      "value": 11,
+      "confidence": 0.04296875
+    },
+    {
+      "programCode": "021112",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.03125
+    },
+    {
+      "programCode": "021112",
+      "order": 2,
+      "value": 47,
+      "confidence": 0.010416666666666657
+    },
+    {
+      "programCode": "021112",
+      "order": 3,
+      "value": 21,
+      "confidence": 0.06901041666666667
+    },
+    {
+      "programCode": "021112",
+      "order": 4,
+      "value": 10,
+      "confidence": 0.09765625
+    },
+    {
+      "programCode": "021122",
+      "order": 1,
+      "value": 6,
+      "confidence": 0.19270833333333331
+    },
+    {
+      "programCode": "021122",
+      "order": 2,
+      "value": 47,
+      "confidence": 0.041666666666666685
+    },
+    {
+      "programCode": "021132",
+      "order": 1,
+      "value": null,
+      "confidence": 1
+    },
+    {
+      "programCode": "021132",
+      "order": 2,
+      "value": 9,
+      "confidence": 0.24869791666666666
+    },
+    {
+      "programCode": "021142",
+      "order": 1,
+      "value": 33,
+      "confidence": 0.033854166666666664
+    },
+    {
+      "programCode": "021142",
+      "order": 2,
+      "value": 11,
+      "confidence": 0.044270833333333336
+    },
+    {
+      "programCode": "021162",
+      "order": 1,
+      "value": 33,
+      "confidence": 0.033854166666666664
+    },
+    {
+      "programCode": "021162",
+      "order": 2,
+      "value": 11,
+      "confidence": 0.044270833333333336
+    },
+    {
+      "programCode": "021192",
+      "order": 1,
+      "value": 9,
+      "confidence": 0.22135416666666666
+    },
+    {
+      "programCode": "021192",
+      "order": 2,
+      "value": 11,
+      "confidence": 0.03515625
+    },
+    {
+      "programCode": "021192",
+      "order": 3,
+      "value": 41,
+      "confidence": 0.03776041666666667
+    },
+    {
+      "programCode": "021202",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.002604166666666666
+    },
+    {
+      "programCode": "021202",
+      "order": 2,
+      "value": 12,
+      "confidence": 0.09765625
+    },
+    {
+      "programCode": "021202",
+      "order": 3,
+      "value": 44,
+      "confidence": 0.0013020833333333426
+    },
+    {
+      "programCode": "021212",
+      "order": 1,
+      "value": 4,
+      "confidence": 0.06640625
+    },
+    {
+      "programCode": "021212",
+      "order": 2,
+      "value": 8,
+      "confidence": 0.10286458333333334
+    },
+    {
+      "programCode": "021212",
+      "order": 3,
+      "value": 11,
+      "confidence": 0.03385416666666667
+    },
+    {
+      "programCode": "021212",
+      "order": 4,
+      "value": 8,
+      "confidence": 0.049479166666666664
+    },
+    {
+      "programCode": "022022",
+      "order": 1,
+      "value": 9,
+      "confidence": 0.2421875
+    },
+    {
+      "programCode": "022022",
+      "order": 2,
+      "value": 11,
+      "confidence": 0.028645833333333332
+    },
+    {
+      "programCode": "022022",
+      "order": 3,
+      "value": 13,
+      "confidence": 0.0390625
+    },
+    {
+      "programCode": "022152",
+      "order": 1,
+      "value": 35,
+      "confidence": 0.04296875
+    },
+    {
+      "programCode": "023062",
+      "order": 1,
+      "value": 10,
+      "confidence": 0.036458333333333336
+    },
+    {
+      "programCode": "023062",
+      "order": 2,
+      "value": 11,
+      "confidence": 0.044270833333333336
+    },
+    {
+      "programCode": "023072",
+      "order": 1,
+      "value": 10,
+      "confidence": 0.036458333333333336
+    },
+    {
+      "programCode": "023072",
+      "order": 2,
+      "value": 11,
+      "confidence": 0.04296875
+    },
+    {
+      "programCode": "023082",
+      "order": 1,
+      "value": 33,
+      "confidence": 0
+    },
+    {
+      "programCode": "023162",
+      "order": 1,
+      "value": 43,
+      "confidence": 0
+    },
+    {
+      "programCode": "023162",
+      "order": 2,
+      "value": null,
+      "confidence": 1
+    },
+    {
+      "programCode": "023212",
+      "order": 1,
+      "value": 31,
+      "confidence": 0.061197916666666664
+    },
+    {
+      "programCode": "023212",
+      "order": 2,
+      "value": 11,
+      "confidence": 0.044270833333333336
+    },
+    {
+      "programCode": "023212",
+      "order": 3,
+      "value": 11,
+      "confidence": 0.03385416666666667
+    },
+    {
+      "programCode": "023222",
+      "order": 1,
+      "value": 27,
+      "confidence": 0.12109374999999999
+    },
+    {
+      "programCode": "023222",
+      "order": 2,
+      "value": 77,
+      "confidence": 0.010416666666666685
+    },
+    {
+      "programCode": "023222",
+      "order": 3,
+      "value": 11,
+      "confidence": 0.006510416666666666
+    },
+    {
+      "programCode": "023232",
+      "order": 1,
+      "value": 42,
+      "confidence": 0.140625
+    },
+    {
+      "programCode": "023232",
+      "order": 2,
+      "value": 10,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "023232",
+      "order": 3,
+      "value": 13,
+      "confidence": 0.006510416666666668
+    },
+    {
+      "programCode": "023242",
+      "order": 1,
+      "value": 40,
+      "confidence": 0.23307291666666669
+    },
+    {
+      "programCode": "023242",
+      "order": 2,
+      "value": 9,
+      "confidence": 0.2578125
+    },
+    {
+      "programCode": "023242",
+      "order": 3,
+      "value": 13,
+      "confidence": 0.009114583333333334
+    },
+    {
+      "programCode": "023252",
+      "order": 1,
+      "value": 19,
+      "confidence": 0.02734375
+    },
+    {
+      "programCode": "023252",
+      "order": 2,
+      "value": 11,
+      "confidence": 0.03515625
+    },
+    {
+      "programCode": "023282",
+      "order": 1,
+      "value": 23,
+      "confidence": 0.05859375
+    },
+    {
+      "programCode": "023282",
+      "order": 2,
+      "value": 9,
+      "confidence": 0.19791666666666669
+    },
+    {
+      "programCode": "023282",
+      "order": 3,
+      "value": 77,
+      "confidence": 0.01041666666666663
+    },
+    {
+      "programCode": "026012",
+      "order": 1,
+      "value": 26,
+      "confidence": 0.17317708333333334
+    },
+    {
+      "programCode": "026012",
+      "order": 2,
+      "value": 29,
+      "confidence": 0.16536458333333331
+    },
+    {
+      "programCode": "026072",
+      "order": 1,
+      "value": 10,
+      "confidence": 0.005208333333333333
+    },
+    {
+      "programCode": "026072",
+      "order": 2,
+      "value": 11,
+      "confidence": 0.04296875
+    },
+    {
+      "programCode": "026082",
+      "order": 1,
+      "value": 12,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "026082",
+      "order": 2,
+      "value": 10,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "026132",
+      "order": 1,
+      "value": 21,
+      "confidence": 0.005208333333333333
+    },
+    {
+      "programCode": "026142",
+      "order": 1,
+      "value": 33,
+      "confidence": 0
+    },
+    {
+      "programCode": "026192",
+      "order": 1,
+      "value": 22,
+      "confidence": 0.16796875
+    },
+    {
+      "programCode": "027082",
+      "order": 1,
+      "value": 7,
+      "confidence": 0.05989583333333334
+    },
+    {
+      "programCode": "027102",
+      "order": 1,
+      "value": 36,
+      "confidence": 0.05859375
+    },
+    {
+      "programCode": "027102",
+      "order": 2,
+      "value": 11,
+      "confidence": 0.0078125
+    },
+    {
+      "programCode": "027122",
+      "order": 1,
+      "value": 39,
+      "confidence": 0.05859375
+    },
+    {
+      "programCode": "027142",
+      "order": 1,
+      "value": 17,
+      "confidence": 0.006510416666666657
+    },
+    {
+      "programCode": "027142",
+      "order": 2,
+      "value": 34,
+      "confidence": 0.026041666666666668
+    },
+    {
+      "programCode": "027152",
+      "order": 1,
+      "value": 31,
+      "confidence": 0.05859375
+    },
+    {
+      "programCode": "027152",
+      "order": 2,
+      "value": 11,
+      "confidence": 0.0078125
+    },
+    {
+      "programCode": "027152",
+      "order": 3,
+      "value": 13,
+      "confidence": 0.06770833333333333
+    },
+    {
+      "programCode": "027162",
+      "order": 1,
+      "value": 32,
+      "confidence": 0.0859375
+    },
+    {
+      "programCode": "027162",
+      "order": 2,
+      "value": 10,
+      "confidence": 0.0078125
+    },
+    {
+      "programCode": "027162",
+      "order": 3,
+      "value": 12,
+      "confidence": 0.03645833333333333
+    },
+    {
+      "programCode": "027172",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "027172",
+      "order": 2,
+      "value": 13,
+      "confidence": 0.06770833333333333
+    },
+    {
+      "programCode": "027172",
+      "order": 3,
+      "value": 50,
+      "confidence": 0.14453125
+    },
+    {
+      "programCode": "027172",
+      "order": 4,
+      "value": 24,
+      "confidence": 0.13671875
+    },
+    {
+      "programCode": "027182",
+      "order": 1,
+      "value": 48,
+      "confidence": 0.10546875
+    },
+    {
+      "programCode": "027182",
+      "order": 2,
+      "value": 12,
+      "confidence": 0.03645833333333333
+    },
+    {
+      "programCode": "027222",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.028645833333333332
+    },
+    {
+      "programCode": "027222",
+      "order": 2,
+      "value": 23,
+      "confidence": 0.033854166666666664
+    },
+    {
+      "programCode": "027332",
+      "order": 1,
+      "value": 8,
+      "confidence": 0.05208333333333333
+    },
+    {
+      "programCode": "027332",
+      "order": 2,
+      "value": 11,
+      "confidence": 0.006510416666666666
+    },
+    {
+      "programCode": "027412",
+      "order": 1,
+      "value": null,
+      "confidence": 1
+    },
+    {
+      "programCode": "030032",
+      "order": 1,
+      "value": 28,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "030032",
+      "order": 2,
+      "value": 15,
+      "confidence": 0.03125
+    },
+    {
+      "programCode": "030042",
+      "order": 1,
+      "value": 9,
+      "confidence": 0.20833333333333334
+    },
+    {
+      "programCode": "030042",
+      "order": 2,
+      "value": 10,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "030112",
+      "order": 1,
+      "value": 31,
+      "confidence": 0.005208333333333333
+    },
+    {
+      "programCode": "030202",
+      "order": 1,
+      "value": 10,
+      "confidence": 0.044270833333333336
+    },
+    {
+      "programCode": "030252",
+      "order": 1,
+      "value": 15,
+      "confidence": 0.07161458333333334
+    },
+    {
+      "programCode": "031022",
+      "order": 1,
+      "value": 29,
+      "confidence": 0.16666666666666666
+    },
+    {
+      "programCode": "031052",
+      "order": 1,
+      "value": 27,
+      "confidence": 0.1640625
+    },
+    {
+      "programCode": "031062",
+      "order": 1,
+      "value": 35,
+      "confidence": 0.048177083333333336
+    },
+    {
+      "programCode": "031062",
+      "order": 2,
+      "value": 13,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "031092",
+      "order": 1,
+      "value": 10,
+      "confidence": 0.010416666666666666
+    },
+    {
+      "programCode": "031092",
+      "order": 2,
+      "value": 8,
+      "confidence": 0.09114583333333334
+    },
+    {
+      "programCode": "031092",
+      "order": 3,
+      "value": 11,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "031132",
+      "order": 1,
+      "value": 43,
+      "confidence": 0.05859375
+    },
+    {
+      "programCode": "031142",
+      "order": 1,
+      "value": 31,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "031152",
+      "order": 1,
+      "value": 27,
+      "confidence": 0.1640625
+    },
+    {
+      "programCode": "031152",
+      "order": 2,
+      "value": 11,
+      "confidence": 0.04296875
+    },
+    {
+      "programCode": "031152",
+      "order": 3,
+      "value": 11,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "031162",
+      "order": 1,
+      "value": 9,
+      "confidence": 0.21875000000000003
+    },
+    {
+      "programCode": "031162",
+      "order": 2,
+      "value": 12,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "031162",
+      "order": 3,
+      "value": 9,
+      "confidence": 0.21875000000000003
+    },
+    {
+      "programCode": "031162",
+      "order": 4,
+      "value": 23,
+      "confidence": 0.07421875
+    },
+    {
+      "programCode": "032012",
+      "order": 1,
+      "value": 33,
+      "confidence": 0.06640625
+    },
+    {
+      "programCode": "032012",
+      "order": 2,
+      "value": 13,
+      "confidence": 0.046875
+    },
+    {
+      "programCode": "032022",
+      "order": 1,
+      "value": 28,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "032022",
+      "order": 2,
+      "value": 12,
+      "confidence": 0.09635416666666667
+    },
+    {
+      "programCode": "032032",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.040364583333333336
+    },
+    {
+      "programCode": "032042",
+      "order": 1,
+      "value": 6,
+      "confidence": 0.032552083333333315
+    },
+    {
+      "programCode": "032042",
+      "order": 2,
+      "value": 20,
+      "confidence": 0.1484375
+    },
+    {
+      "programCode": "032072",
+      "order": 1,
+      "value": 12,
+      "confidence": 0.10026041666666667
+    },
+    {
+      "programCode": "032072",
+      "order": 2,
+      "value": 11,
+      "confidence": 0.040364583333333336
+    },
+    {
+      "programCode": "032082",
+      "order": 1,
+      "value": 12,
+      "confidence": 0.09635416666666667
+    },
+    {
+      "programCode": "032082",
+      "order": 2,
+      "value": 9,
+      "confidence": 0.22526041666666666
+    },
+    {
+      "programCode": "032082",
+      "order": 3,
+      "value": 8,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "032092",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.040364583333333336
+    },
+    {
+      "programCode": "032092",
+      "order": 2,
+      "value": 8,
+      "confidence": 0.05208333333333333
+    },
+    {
+      "programCode": "032092",
+      "order": 3,
+      "value": 6,
+      "confidence": 0.03515625
+    },
+    {
+      "programCode": "032112",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.040364583333333336
+    },
+    {
+      "programCode": "032112",
+      "order": 2,
+      "value": 8,
+      "confidence": 0.05208333333333333
+    },
+    {
+      "programCode": "032112",
+      "order": 3,
+      "value": 5,
+      "confidence": 0.03515625
+    },
+    {
+      "programCode": "032122",
+      "order": 1,
+      "value": 34,
+      "confidence": 0.0859375
+    },
+    {
+      "programCode": "032132",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.040364583333333336
+    },
+    {
+      "programCode": "032152",
+      "order": 1,
+      "value": 39,
+      "confidence": 0.05729166666666667
+    },
+    {
+      "programCode": "032152",
+      "order": 2,
+      "value": 9,
+      "confidence": 0.24869791666666666
+    },
+    {
+      "programCode": "032162",
+      "order": 1,
+      "value": 31,
+      "confidence": 0.055989583333333336
+    },
+    {
+      "programCode": "032162",
+      "order": 2,
+      "value": 9,
+      "confidence": 0.22526041666666666
+    },
+    {
+      "programCode": "032172",
+      "order": 1,
+      "value": 37,
+      "confidence": 0.055989583333333336
+    },
+    {
+      "programCode": "032202",
+      "order": 1,
+      "value": 17,
+      "confidence": 0.05859375
+    },
+    {
+      "programCode": "032232",
+      "order": 1,
+      "value": null,
+      "confidence": 1
+    },
+    {
+      "programCode": "032232",
+      "order": 2,
+      "value": null,
+      "confidence": 1
+    },
+    {
+      "programCode": "032232",
+      "order": 3,
+      "value": null,
+      "confidence": 1
+    },
+    {
+      "programCode": "032252",
+      "order": 1,
+      "value": 18,
+      "confidence": 0.09765625
+    },
+    {
+      "programCode": "032292",
+      "order": 1,
+      "value": 32,
+      "confidence": 0.09244791666666667
+    },
+    {
+      "programCode": "033012",
+      "order": 1,
+      "value": 8,
+      "confidence": 0.08854166666666666
+    },
+    {
+      "programCode": "033012",
+      "order": 2,
+      "value": 18,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "033012",
+      "order": 3,
+      "value": 30,
+      "confidence": 0.08072916666666667
+    },
+    {
+      "programCode": "033022",
+      "order": 1,
+      "value": 45,
+      "confidence": 0.125
+    },
+    {
+      "programCode": "033052",
+      "order": 1,
+      "value": 31,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "033052",
+      "order": 2,
+      "value": 12,
+      "confidence": 0.10026041666666667
+    },
+    {
+      "programCode": "033082",
+      "order": 1,
+      "value": 10,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "033092",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.006510416666666667
+    },
+    {
+      "programCode": "033102",
+      "order": 1,
+      "value": 73,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "033122",
+      "order": 1,
+      "value": 33,
+      "confidence": 0
+    },
+    {
+      "programCode": "033132",
+      "order": 1,
+      "value": 32,
+      "confidence": 0.016927083333333332
+    },
+    {
+      "programCode": "033132",
+      "order": 2,
+      "value": 10,
+      "confidence": 0.09765625
+    },
+    {
+      "programCode": "033142",
+      "order": 1,
+      "value": 5,
+      "confidence": 0.08854166666666667
+    },
+    {
+      "programCode": "033142",
+      "order": 2,
+      "value": 27,
+      "confidence": 0.16927083333333334
+    },
+    {
+      "programCode": "033142",
+      "order": 3,
+      "value": 8,
+      "confidence": 0.0026041666666666574
+    },
+    {
+      "programCode": "033142",
+      "order": 4,
+      "value": 44,
+      "confidence": 0.005208333333333315
+    },
+    {
+      "programCode": "033162",
+      "order": 1,
+      "value": 7,
+      "confidence": 0.10416666666666667
+    },
+    {
+      "programCode": "033162",
+      "order": 2,
+      "value": 6,
+      "confidence": 0.19921875
+    },
+    {
+      "programCode": "033162",
+      "order": 3,
+      "value": 47,
+      "confidence": 0.005208333333333315
+    },
+    {
+      "programCode": "033172",
+      "order": 1,
+      "value": 12,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "033172",
+      "order": 2,
+      "value": 11,
+      "confidence": 0.03515625
+    },
+    {
+      "programCode": "033182",
+      "order": 1,
+      "value": 20,
+      "confidence": 0.17447916666666666
+    },
+    {
+      "programCode": "033202",
+      "order": 1,
+      "value": 39,
+      "confidence": 0.0625
+    },
+    {
+      "programCode": "033212",
+      "order": 1,
+      "value": 19,
+      "confidence": 0.07552083333333333
+    },
+    {
+      "programCode": "033212",
+      "order": 2,
+      "value": 10,
+      "confidence": 0.03125
+    },
+    {
+      "programCode": "034042",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.03515625
+    },
+    {
+      "programCode": "034072",
+      "order": 1,
+      "value": 1,
+      "confidence": 0.006510416666666664
+    },
+    {
+      "programCode": "034122",
+      "order": 1,
+      "value": 27,
+      "confidence": 0.15234375
+    },
+    {
+      "programCode": "034122",
+      "order": 2,
+      "value": 47,
+      "confidence": 0.0013020833333333148
+    },
+    {
+      "programCode": "034142",
+      "order": 1,
+      "value": 41,
+      "confidence": 0.06901041666666667
+    },
+    {
+      "programCode": "034162",
+      "order": 1,
+      "value": 6,
+      "confidence": 0.19921875
+    },
+    {
+      "programCode": "034162",
+      "order": 2,
+      "value": 47,
+      "confidence": 0.01302083333333337
+    },
+    {
+      "programCode": "034202",
+      "order": 1,
+      "value": 28,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "034222",
+      "order": 1,
+      "value": 1,
+      "confidence": 0.006510416666666664
+    },
+    {
+      "programCode": "034222",
+      "order": 2,
+      "value": 7,
+      "confidence": 0.03515625
+    },
+    {
+      "programCode": "034232",
+      "order": 1,
+      "value": 20,
+      "confidence": 0.16015625
+    },
+    {
+      "programCode": "034242",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "034352",
+      "order": 1,
+      "value": 3,
+      "confidence": 0
+    },
+    {
+      "programCode": "034352",
+      "order": 2,
+      "value": 1,
+      "confidence": 0.0013020833333333356
+    },
+    {
+      "programCode": "034362",
+      "order": 1,
+      "value": 1,
+      "confidence": 0.006510416666666664
+    },
+    {
+      "programCode": "034362",
+      "order": 2,
+      "value": 8,
+      "confidence": 0.009114583333333334
+    },
+    {
+      "programCode": "034392",
+      "order": 1,
+      "value": 13,
+      "confidence": 0
+    },
+    {
+      "programCode": "034392",
+      "order": 2,
+      "value": 35,
+      "confidence": 0.07421875
+    },
+    {
+      "programCode": "034402",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "034402",
+      "order": 2,
+      "value": 7,
+      "confidence": 0.14583333333333334
+    },
+    {
+      "programCode": "034422",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "034422",
+      "order": 2,
+      "value": 11,
+      "confidence": 0.06249999999999999
+    },
+    {
+      "programCode": "034442",
+      "order": 1,
+      "value": 24,
+      "confidence": 0.15625
+    },
+    {
+      "programCode": "035032",
+      "order": 1,
+      "value": null,
+      "confidence": 1
+    },
+    {
+      "programCode": "035032",
+      "order": 2,
+      "value": 8,
+      "confidence": 0.09114583333333334
+    },
+    {
+      "programCode": "035032",
+      "order": 3,
+      "value": 12,
+      "confidence": 0.005208333333333333
+    },
+    {
+      "programCode": "035072",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "035072",
+      "order": 2,
+      "value": 12,
+      "confidence": 0.005208333333333333
+    },
+    {
+      "programCode": "035082",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.0078125
+    },
+    {
+      "programCode": "035082",
+      "order": 2,
+      "value": 9,
+      "confidence": 0.2421875
+    },
+    {
+      "programCode": "035082",
+      "order": 3,
+      "value": 14,
+      "confidence": 0.009114583333333334
+    },
+    {
+      "programCode": "035092",
+      "order": 1,
+      "value": 1,
+      "confidence": 0.006510416666666664
+    },
+    {
+      "programCode": "035092",
+      "order": 2,
+      "value": 6,
+      "confidence": 0.0546875
+    },
+    {
+      "programCode": "035092",
+      "order": 3,
+      "value": 11,
+      "confidence": 0.04296875
+    },
+    {
+      "programCode": "035102",
+      "order": 1,
+      "value": 27,
+      "confidence": 0.16015625
+    },
+    {
+      "programCode": "035142",
+      "order": 1,
+      "value": 31,
+      "confidence": 0.061197916666666664
+    },
+    {
+      "programCode": "035182",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "035182",
+      "order": 2,
+      "value": 6,
+      "confidence": 0.0546875
+    },
+    {
+      "programCode": "036012",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "036012",
+      "order": 2,
+      "value": 1,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "036012",
+      "order": 3,
+      "value": 7,
+      "confidence": 0.14583333333333334
+    },
+    {
+      "programCode": "036022",
+      "order": 1,
+      "value": 16,
+      "confidence": 0.009114583333333334
+    },
+    {
+      "programCode": "036022",
+      "order": 2,
+      "value": 11,
+      "confidence": 0.006510416666666668
+    },
+    {
+      "programCode": "036042",
+      "order": 1,
+      "value": 7,
+      "confidence": 0.13020833333333331
+    },
+    {
+      "programCode": "036062",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.0078125
+    },
+    {
+      "programCode": "036062",
+      "order": 2,
+      "value": 28,
+      "confidence": 0.09765625
+    },
+    {
+      "programCode": "036072",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.002604166666666666
+    },
+    {
+      "programCode": "036072",
+      "order": 2,
+      "value": 11,
+      "confidence": 0.010416666666666666
+    },
+    {
+      "programCode": "036082",
+      "order": 1,
+      "value": 31,
+      "confidence": 0.009114583333333334
+    },
+    {
+      "programCode": "036172",
+      "order": 1,
+      "value": 5,
+      "confidence": 0.03515625
+    },
+    {
+      "programCode": "036222",
+      "order": 1,
+      "value": 47,
+      "confidence": 0.01041666666666663
+    },
+    {
+      "programCode": "036282",
+      "order": 1,
+      "value": 19,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "036282",
+      "order": 2,
+      "value": 12,
+      "confidence": 0.0078125
+    },
+    {
+      "programCode": "036282",
+      "order": 3,
+      "value": 12,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "036292",
+      "order": 1,
+      "value": 19,
+      "confidence": 0.006510416666666667
+    },
+    {
+      "programCode": "036292",
+      "order": 2,
+      "value": 14,
+      "confidence": 0.06510416666666667
+    },
+    {
+      "programCode": "036292",
+      "order": 3,
+      "value": 11,
+      "confidence": 0.07682291666666667
+    },
+    {
+      "programCode": "036302",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.036458333333333336
+    },
+    {
+      "programCode": "036302",
+      "order": 2,
+      "value": 5,
+      "confidence": 0.11718750000000001
+    },
+    {
+      "programCode": "036302",
+      "order": 3,
+      "value": 7,
+      "confidence": 0.037760416666666685
+    },
+    {
+      "programCode": "038142",
+      "order": 1,
+      "value": 4,
+      "confidence": 0.24088541666666669
+    },
+    {
+      "programCode": "038142",
+      "order": 2,
+      "value": 47,
+      "confidence": 0.0078125
+    },
+    {
+      "programCode": "038142",
+      "order": 3,
+      "value": 14,
+      "confidence": 0.040364583333333336
+    },
+    {
+      "programCode": "039032",
+      "order": 1,
+      "value": 29,
+      "confidence": 0.16927083333333334
+    },
+    {
+      "programCode": "040052",
+      "order": 1,
+      "value": 1,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "040052",
+      "order": 2,
+      "value": 2,
+      "confidence": 0.15755208333333334
+    },
+    {
+      "programCode": "040052",
+      "order": 3,
+      "value": 10,
+      "confidence": 0.06770833333333333
+    },
+    {
+      "programCode": "040082",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.0078125
+    },
+    {
+      "programCode": "040132",
+      "order": 1,
+      "value": 0,
+      "confidence": 0.01953125
+    },
+    {
+      "programCode": "040132",
+      "order": 2,
+      "value": 2,
+      "confidence": 0.15755208333333334
+    },
+    {
+      "programCode": "040142",
+      "order": 1,
+      "value": 47,
+      "confidence": 0.014322916666666657
+    },
+    {
+      "programCode": "040142",
+      "order": 2,
+      "value": 29,
+      "confidence": 0.17317708333333334
+    },
+    {
+      "programCode": "040182",
+      "order": 1,
+      "value": 22,
+      "confidence": 0.17708333333333334
+    },
+    {
+      "programCode": "040202",
+      "order": 1,
+      "value": 26,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "040232",
+      "order": 1,
+      "value": 21,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "040242",
+      "order": 1,
+      "value": 28,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "040272",
+      "order": 1,
+      "value": 1,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "041032",
+      "order": 1,
+      "value": 1,
+      "confidence": 0.006510416666666664
+    },
+    {
+      "programCode": "041032",
+      "order": 2,
+      "value": 11,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "041052",
+      "order": 1,
+      "value": 1,
+      "confidence": 0.006510416666666664
+    },
+    {
+      "programCode": "041052",
+      "order": 2,
+      "value": 10,
+      "confidence": 0.10026041666666667
+    },
+    {
+      "programCode": "041072",
+      "order": 1,
+      "value": 9,
+      "confidence": 0.22916666666666666
+    },
+    {
+      "programCode": "041072",
+      "order": 2,
+      "value": 11,
+      "confidence": 0.03125
+    },
+    {
+      "programCode": "041072",
+      "order": 3,
+      "value": 11,
+      "confidence": 0.0078125
+    },
+    {
+      "programCode": "041082",
+      "order": 1,
+      "value": 22,
+      "confidence": 0.1484375
+    },
+    {
+      "programCode": "041082",
+      "order": 2,
+      "value": 11,
+      "confidence": 0.009114583333333334
+    },
+    {
+      "programCode": "041102",
+      "order": 1,
+      "value": 12,
+      "confidence": 0.006510416666666668
+    },
+    {
+      "programCode": "041102",
+      "order": 2,
+      "value": 20,
+      "confidence": 0.15364583333333334
+    },
+    {
+      "programCode": "041132",
+      "order": 1,
+      "value": 7,
+      "confidence": 0.04036458333333337
+    },
+    {
+      "programCode": "041152",
+      "order": 1,
+      "value": 37,
+      "confidence": 0.05859375
+    },
+    {
+      "programCode": "041162",
+      "order": 1,
+      "value": 47,
+      "confidence": 0.014322916666666685
+    },
+    {
+      "programCode": "041162",
+      "order": 2,
+      "value": 51,
+      "confidence": 0.005208333333333334
+    },
+    {
+      "programCode": "041172",
+      "order": 1,
+      "value": 48,
+      "confidence": 0.08203125
+    },
+    {
+      "programCode": "041182",
+      "order": 1,
+      "value": 48,
+      "confidence": 0.10546875
+    },
+    {
+      "programCode": "041202",
+      "order": 1,
+      "value": 49,
+      "confidence": 0.23307291666666666
+    },
+    {
+      "programCode": "041222",
+      "order": 1,
+      "value": 34,
+      "confidence": 0.048177083333333336
+    },
+    {
+      "programCode": "041222",
+      "order": 2,
+      "value": 12,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "041222",
+      "order": 3,
+      "value": 11,
+      "confidence": 0.0078125
+    },
+    {
+      "programCode": "041232",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "041232",
+      "order": 2,
+      "value": 8,
+      "confidence": 0.0013020833333333287
+    },
+    {
+      "programCode": "041242",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.0078125
+    },
+    {
+      "programCode": "041242",
+      "order": 2,
+      "value": 10,
+      "confidence": 0.009114583333333334
+    },
+    {
+      "programCode": "041242",
+      "order": 3,
+      "value": 11,
+      "confidence": 0.0078125
+    },
+    {
+      "programCode": "041282",
+      "order": 1,
+      "value": 20,
+      "confidence": 0.1640625
+    },
+    {
+      "programCode": "041282",
+      "order": 2,
+      "value": 24,
+      "confidence": 0.14322916666666669
+    },
+    {
+      "programCode": "041292",
+      "order": 1,
+      "value": 18,
+      "confidence": 0.0013020833333333287
+    },
+    {
+      "programCode": "041292",
+      "order": 2,
+      "value": 23,
+      "confidence": 0.06640625
+    },
+    {
+      "programCode": "041292",
+      "order": 3,
+      "value": 48,
+      "confidence": 0.006510416666666664
+    },
+    {
+      "programCode": "041362",
+      "order": 1,
+      "value": 8,
+      "confidence": 0.006510416666666671
+    },
+    {
+      "programCode": "042022",
+      "order": 1,
+      "value": 17,
+      "confidence": 0.0234375
+    },
+    {
+      "programCode": "042022",
+      "order": 2,
+      "value": null,
+      "confidence": 1
+    },
+    {
+      "programCode": "042112",
+      "order": 1,
+      "value": 8,
+      "confidence": 0.026041666666666664
+    },
+    {
+      "programCode": "042112",
+      "order": 2,
+      "value": null,
+      "confidence": 1
+    },
+    {
+      "programCode": "042292",
+      "order": 1,
+      "value": 8,
+      "confidence": 0.026041666666666664
+    },
+    {
+      "programCode": "042292",
+      "order": 2,
+      "value": null,
+      "confidence": 1
+    },
+    {
+      "programCode": "042292",
+      "order": 3,
+      "value": 19,
+      "confidence": 0.01171875
+    },
+    {
+      "programCode": "042472",
+      "order": 1,
+      "value": null,
+      "confidence": 1
+    },
+    {
+      "programCode": "042482",
+      "order": 1,
+      "value": null,
+      "confidence": 1
+    },
+    {
+      "programCode": "043062",
+      "order": 1,
+      "value": 7,
+      "confidence": 0.1328125
+    },
+    {
+      "programCode": "043072",
+      "order": 1,
+      "value": 5,
+      "confidence": 0.13411458333333334
+    },
+    {
+      "programCode": "043092",
+      "order": 1,
+      "value": 5,
+      "confidence": 0.13411458333333334
+    },
+    {
+      "programCode": "043132",
+      "order": 1,
+      "value": 8,
+      "confidence": 0.006510416666666671
+    },
+    {
+      "programCode": "043192",
+      "order": 1,
+      "value": null,
+      "confidence": 1
+    },
+    {
+      "programCode": "043212",
+      "order": 1,
+      "value": 8,
+      "confidence": 0.0013020833333333356
+    },
+    {
+      "programCode": "043232",
+      "order": 1,
+      "value": null,
+      "confidence": 1
+    },
+    {
+      "programCode": "045052",
+      "order": 1,
+      "value": 43,
+      "confidence": 0.010416666666666685
+    },
+    {
+      "programCode": "045052",
+      "order": 2,
+      "value": 3,
+      "confidence": 0.06640625
+    },
+    {
+      "programCode": "045082",
+      "order": 1,
+      "value": 7,
+      "confidence": 0.10416666666666667
+    },
+    {
+      "programCode": "045302",
+      "order": 1,
+      "value": 1,
+      "confidence": 0.006510416666666664
+    },
+    {
+      "programCode": "045322",
+      "order": 1,
+      "value": 1,
+      "confidence": 0.006510416666666664
+    },
+    {
+      "programCode": "045402",
+      "order": 1,
+      "value": 7,
+      "confidence": 0.11718749999999999
+    },
+    {
+      "programCode": "045412",
+      "order": 1,
+      "value": 1,
+      "confidence": 0
+    },
+    {
+      "programCode": "045432",
+      "order": 1,
+      "value": null,
+      "confidence": 1
+    },
+    {
+      "programCode": "045432",
+      "order": 2,
+      "value": 4,
+      "confidence": 0.24088541666666669
+    },
+    {
+      "programCode": "045432",
+      "order": 3,
+      "value": 1,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "046012",
+      "order": 1,
+      "value": 26,
+      "confidence": 0.1484375
+    },
+    {
+      "programCode": "046012",
+      "order": 2,
+      "value": 11,
+      "confidence": 0.0078125
+    },
+    {
+      "programCode": "046072",
+      "order": 1,
+      "value": 8,
+      "confidence": 0.026041666666666664
+    },
+    {
+      "programCode": "046072",
+      "order": 2,
+      "value": null,
+      "confidence": 1
+    },
+    {
+      "programCode": "046102",
+      "order": 1,
+      "value": 6,
+      "confidence": 0.18098958333333334
+    },
+    {
+      "programCode": "046102",
+      "order": 2,
+      "value": 11,
+      "confidence": 0.0078125
+    },
+    {
+      "programCode": "046112",
+      "order": 1,
+      "value": 6,
+      "confidence": 0.19661458333333334
+    },
+    {
+      "programCode": "046112",
+      "order": 2,
+      "value": 10,
+      "confidence": 0.09765625
+    },
+    {
+      "programCode": "046132",
+      "order": 1,
+      "value": 20,
+      "confidence": 0.16015625
+    },
+    {
+      "programCode": "046152",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.002604166666666666
+    },
+    {
+      "programCode": "046152",
+      "order": 2,
+      "value": 12,
+      "confidence": 0.06901041666666667
+    },
+    {
+      "programCode": "046202",
+      "order": 1,
+      "value": 7,
+      "confidence": 0.10416666666666667
+    },
+    {
+      "programCode": "046242",
+      "order": 1,
+      "value": 8,
+      "confidence": 0.12760416666666666
+    },
+    {
+      "programCode": "046242",
+      "order": 2,
+      "value": 7,
+      "confidence": 0.13541666666666666
+    },
+    {
+      "programCode": "046272",
+      "order": 1,
+      "value": null,
+      "confidence": 1
+    },
+    {
+      "programCode": "046342",
+      "order": 1,
+      "value": 17,
+      "confidence": 0.03645833333333333
+    },
+    {
+      "programCode": "046342",
+      "order": 2,
+      "value": 10,
+      "confidence": 0.09505208333333333
+    },
+    {
+      "programCode": "046382",
+      "order": 1,
+      "value": 9,
+      "confidence": 0.21744791666666669
+    },
+    {
+      "programCode": "046382",
+      "order": 2,
+      "value": 22,
+      "confidence": 0.1484375
+    },
+    {
+      "programCode": "046392",
+      "order": 1,
+      "value": 3,
+      "confidence": 0.07291666666666667
+    },
+    {
+      "programCode": "046392",
+      "order": 2,
+      "value": 19,
+      "confidence": 0.10026041666666667
+    },
+    {
+      "programCode": "046452",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.005208333333333334
+    },
+    {
+      "programCode": "046452",
+      "order": 2,
+      "value": 6,
+      "confidence": 0.19010416666666666
+    },
+    {
+      "programCode": "046472",
+      "order": 1,
+      "value": 10,
+      "confidence": 0.08203125
+    },
+    {
+      "programCode": "046472",
+      "order": 2,
+      "value": 8,
+      "confidence": 0.006510416666666671
+    },
+    {
+      "programCode": "046512",
+      "order": 1,
+      "value": 17,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "046582",
+      "order": 1,
+      "value": 22,
+      "confidence": 0.15104166666666666
+    },
+    {
+      "programCode": "046592",
+      "order": 1,
+      "value": 20,
+      "confidence": 0.15234375
+    },
+    {
+      "programCode": "046592",
+      "order": 2,
+      "value": 7,
+      "confidence": 0.1328125
+    },
+    {
+      "programCode": "047142",
+      "order": 1,
+      "value": 10,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "047192",
+      "order": 1,
+      "value": 7,
+      "confidence": 0.09505208333333333
+    },
+    {
+      "programCode": "047192",
+      "order": 2,
+      "value": 4,
+      "confidence": 0.040364583333333315
+    },
+    {
+      "programCode": "047242",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.009114583333333334
+    },
+    {
+      "programCode": "047242",
+      "order": 2,
+      "value": 11,
+      "confidence": 0.028645833333333332
+    },
+    {
+      "programCode": "050032",
+      "order": 1,
+      "value": 21,
+      "confidence": 0.10026041666666667
+    },
+    {
+      "programCode": "050062",
+      "order": 1,
+      "value": 4,
+      "confidence": 0.23567708333333334
+    },
+    {
+      "programCode": "050062",
+      "order": 2,
+      "value": 11,
+      "confidence": 0.0078125
+    },
+    {
+      "programCode": "050132",
+      "order": 1,
+      "value": 26,
+      "confidence": 0.13541666666666669
+    },
+    {
+      "programCode": "050142",
+      "order": 1,
+      "value": 25,
+      "confidence": 0.10546875
+    },
+    {
+      "programCode": "050152",
+      "order": 1,
+      "value": 18,
+      "confidence": 0.005208333333333334
+    },
+    {
+      "programCode": "050152",
+      "order": 2,
+      "value": 7,
+      "confidence": 0.09765625
+    },
+    {
+      "programCode": "050162",
+      "order": 1,
+      "value": 28,
+      "confidence": 0.09765625
+    },
+    {
+      "programCode": "050172",
+      "order": 1,
+      "value": 17,
+      "confidence": 0.061197916666666664
+    },
+    {
+      "programCode": "050192",
+      "order": 1,
+      "value": 10,
+      "confidence": 0.09765625
+    },
+    {
+      "programCode": "050212",
+      "order": 1,
+      "value": 1,
+      "confidence": 0.006510416666666664
+    },
+    {
+      "programCode": "050212",
+      "order": 2,
+      "value": 6,
+      "confidence": 0.20572916666666666
+    },
+    {
+      "programCode": "050232",
+      "order": 1,
+      "value": 1,
+      "confidence": 0.006510416666666664
+    },
+    {
+      "programCode": "050232",
+      "order": 2,
+      "value": 8,
+      "confidence": 0.0013020833333333356
+    },
+    {
+      "programCode": "050312",
+      "order": 1,
+      "value": 7,
+      "confidence": 0.1171875
+    },
+    {
+      "programCode": "050322",
+      "order": 1,
+      "value": 8,
+      "confidence": 0.0013020833333333356
+    },
+    {
+      "programCode": "050342",
+      "order": 1,
+      "value": 2,
+      "confidence": 0.17838541666666666
+    },
+    {
+      "programCode": "050342",
+      "order": 2,
+      "value": 5,
+      "confidence": 0.13151041666666666
+    },
+    {
+      "programCode": "050402",
+      "order": 1,
+      "value": 5,
+      "confidence": 0.13411458333333334
+    },
+    {
+      "programCode": "050432",
+      "order": 1,
+      "value": 4,
+      "confidence": 0.24348958333333334
+    },
+    {
+      "programCode": "050432",
+      "order": 2,
+      "value": 7,
+      "confidence": 0.13020833333333334
+    },
+    {
+      "programCode": "050522",
+      "order": 1,
+      "value": 7,
+      "confidence": 0.1328125
+    },
+    {
+      "programCode": "050542",
+      "order": 1,
+      "value": 5,
+      "confidence": 0.11588541666666669
+    },
+    {
+      "programCode": "050762",
+      "order": 1,
+      "value": 8,
+      "confidence": 0.05208333333333333
+    },
+    {
+      "programCode": "050762",
+      "order": 2,
+      "value": null,
+      "confidence": 1
+    },
+    {
+      "programCode": "051112",
+      "order": 1,
+      "value": 8,
+      "confidence": 0.026041666666666664
+    },
+    {
+      "programCode": "051112",
+      "order": 2,
+      "value": 3,
+      "confidence": 0.024739583333333332
+    },
+    {
+      "programCode": "051112",
+      "order": 3,
+      "value": 7,
+      "confidence": 0.1328125
+    },
+    {
+      "programCode": "051292",
+      "order": 1,
+      "value": 8,
+      "confidence": 0.026041666666666664
+    },
+    {
+      "programCode": "051292",
+      "order": 2,
+      "value": null,
+      "confidence": 1
+    },
+    {
+      "programCode": "051412",
+      "order": 1,
+      "value": 7,
+      "confidence": 0.1328125
+    },
+    {
+      "programCode": "051462",
+      "order": 1,
+      "value": 8,
+      "confidence": 0.06380208333333333
+    },
+    {
+      "programCode": "051462",
+      "order": 2,
+      "value": null,
+      "confidence": 1
+    },
+    {
+      "programCode": "051582",
+      "order": 1,
+      "value": null,
+      "confidence": 1
+    },
+    {
+      "programCode": "056012",
+      "order": 1,
+      "value": 38,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "056042",
+      "order": 1,
+      "value": 772,
+      "confidence": 0.009114583333333343
+    },
+    {
+      "programCode": "058042",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.0078125
+    },
+    {
+      "programCode": "058042",
+      "order": 2,
+      "value": 8,
+      "confidence": 0.11979166666666667
+    },
+    {
+      "programCode": "058052",
+      "order": 1,
+      "value": 10,
+      "confidence": 0.09765625
+    },
+    {
+      "programCode": "058052",
+      "order": 2,
+      "value": 13,
+      "confidence": 0.04036458333333333
+    },
+    {
+      "programCode": "058072",
+      "order": 1,
+      "value": 22,
+      "confidence": 0.1640625
+    },
+    {
+      "programCode": "058112",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "058122",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "058122",
+      "order": 2,
+      "value": 3,
+      "confidence": 0.07291666666666667
+    },
+    {
+      "programCode": "058132",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.0078125
+    },
+    {
+      "programCode": "058132",
+      "order": 2,
+      "value": 3,
+      "confidence": 0.0703125
+    },
+    {
+      "programCode": "058142",
+      "order": 1,
+      "value": 16,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "058152",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.0078125
+    },
+    {
+      "programCode": "058152",
+      "order": 2,
+      "value": 8,
+      "confidence": 0.11979166666666667
+    },
+    {
+      "programCode": "058172",
+      "order": 1,
+      "value": null,
+      "confidence": 1
+    },
+    {
+      "programCode": "058172",
+      "order": 2,
+      "value": 7,
+      "confidence": 0.06640625
+    },
+    {
+      "programCode": "058172",
+      "order": 3,
+      "value": 9,
+      "confidence": 0.22135416666666666
+    },
+    {
+      "programCode": "058192",
+      "order": 1,
+      "value": 20,
+      "confidence": 0.15234375
+    },
+    {
+      "programCode": "058192",
+      "order": 2,
+      "value": 11,
+      "confidence": 0.009114583333333334
+    },
+    {
+      "programCode": "058222",
+      "order": 1,
+      "value": 15,
+      "confidence": 0.08593750000000001
+    },
+    {
+      "programCode": "058222",
+      "order": 2,
+      "value": 17,
+      "confidence": 0.006510416666666685
+    },
+    {
+      "programCode": "058242",
+      "order": 1,
+      "value": 44,
+      "confidence": 0.0026041666666666574
+    },
+    {
+      "programCode": "058242",
+      "order": 2,
+      "value": 10,
+      "confidence": 0.10026041666666667
+    },
+    {
+      "programCode": "058262",
+      "order": 1,
+      "value": 47,
+      "confidence": 0.013020833333333315
+    },
+    {
+      "programCode": "058262",
+      "order": 2,
+      "value": 11,
+      "confidence": 0.04296875
+    },
+    {
+      "programCode": "058282",
+      "order": 1,
+      "value": 10,
+      "confidence": 0.036458333333333336
+    },
+    {
+      "programCode": "058292",
+      "order": 1,
+      "value": null,
+      "confidence": 1
+    },
+    {
+      "programCode": "058292",
+      "order": 2,
+      "value": null,
+      "confidence": 1
+    },
+    {
+      "programCode": "059062",
+      "order": 1,
+      "value": 7,
+      "confidence": 0.13020833333333334
+    },
+    {
+      "programCode": "059322",
+      "order": 1,
+      "value": 8,
+      "confidence": 0.0013020833333333356
+    },
+    {
+      "programCode": "059352",
+      "order": 1,
+      "value": 1,
+      "confidence": 0.006510416666666664
+    },
+    {
+      "programCode": "059372",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.006510416666666668
+    },
+    {
+      "programCode": "059392",
+      "order": 1,
+      "value": 1,
+      "confidence": 0.006510416666666664
+    },
+    {
+      "programCode": "059452",
+      "order": 1,
+      "value": 7,
+      "confidence": 0.10677083333333333
+    },
+    {
+      "programCode": "063012",
+      "order": 1,
+      "value": 7,
+      "confidence": 0.10416666666666667
+    },
+    {
+      "programCode": "063012",
+      "order": 2,
+      "value": 12,
+      "confidence": 0.009114583333333334
+    },
+    {
+      "programCode": "065012",
+      "order": 1,
+      "value": 1,
+      "confidence": 0.006510416666666664
+    },
+    {
+      "programCode": "065032",
+      "order": 1,
+      "value": 1,
+      "confidence": 0.006510416666666664
+    },
+    {
+      "programCode": "065052",
+      "order": 1,
+      "value": 1,
+      "confidence": 0.006510416666666664
+    },
+    {
+      "programCode": "065072",
+      "order": 1,
+      "value": 1,
+      "confidence": 0.006510416666666664
+    },
+    {
+      "programCode": "079102",
+      "order": 1,
+      "value": 12,
+      "confidence": 0.01171875
+    },
+    {
+      "programCode": "079102",
+      "order": 2,
+      "value": 7,
+      "confidence": 0.13020833333333334
+    },
+    {
+      "programCode": "079192",
+      "order": 1,
+      "value": 7,
+      "confidence": 0.10416666666666667
+    },
+    {
+      "programCode": "079252",
+      "order": 1,
+      "value": 7,
+      "confidence": 0.14322916666666666
+    },
+    {
+      "programCode": "079392",
+      "order": 1,
+      "value": 7,
+      "confidence": 0.14322916666666666
+    },
+    {
+      "programCode": "099012",
+      "order": 1,
+      "value": 51,
+      "confidence": 0.0625
+    },
+    {
+      "programCode": "099012",
+      "order": 2,
+      "value": 11,
+      "confidence": 0.06510416666666667
+    },
+    {
+      "programCode": "099012",
+      "order": 3,
+      "value": 12,
+      "confidence": 0.044270833333333336
+    },
+    {
+      "programCode": "099012",
+      "order": 4,
+      "value": 13,
+      "confidence": 0.005208333333333333
+    },
+    {
+      "programCode": "099022",
+      "order": 1,
+      "value": 46,
+      "confidence": 0.203125
+    },
+    {
+      "programCode": "099022",
+      "order": 2,
+      "value": 6,
+      "confidence": 0.032552083333333315
+    },
+    {
+      "programCode": "099022",
+      "order": 3,
+      "value": 11,
+      "confidence": 0.03515625
+    },
+    {
+      "programCode": "099022",
+      "order": 4,
+      "value": 12,
+      "confidence": 0.024739583333333332
+    },
+    {
+      "programCode": "099032",
+      "order": 1,
+      "value": 43,
+      "confidence": 0.05598958333333333
+    },
+    {
+      "programCode": "099032",
+      "order": 2,
+      "value": 6,
+      "confidence": 0.04036458333333337
+    },
+    {
+      "programCode": "099032",
+      "order": 3,
+      "value": 11,
+      "confidence": 0.07682291666666667
+    },
+    {
+      "programCode": "099032",
+      "order": 4,
+      "value": 23,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "099042",
+      "order": 1,
+      "value": 43,
+      "confidence": 0.08203125
+    },
+    {
+      "programCode": "099042",
+      "order": 2,
+      "value": 6,
+      "confidence": 0.032552083333333315
+    },
+    {
+      "programCode": "099042",
+      "order": 3,
+      "value": 11,
+      "confidence": 0.03515625
+    },
+    {
+      "programCode": "099042",
+      "order": 4,
+      "value": 13,
+      "confidence": 0
+    },
+    {
+      "programCode": "099052",
+      "order": 1,
+      "value": 52,
+      "confidence": 0.09114583333333331
+    },
+    {
+      "programCode": "099052",
+      "order": 2,
+      "value": 10,
+      "confidence": 0.016927083333333332
+    },
+    {
+      "programCode": "099052",
+      "order": 3,
+      "value": 12,
+      "confidence": 0.005208333333333333
+    },
+    {
+      "programCode": "099052",
+      "order": 4,
+      "value": 23,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "099062",
+      "order": 1,
+      "value": 43,
+      "confidence": 0.08203125
+    },
+    {
+      "programCode": "099062",
+      "order": 2,
+      "value": 7,
+      "confidence": 0.032552083333333315
+    },
+    {
+      "programCode": "099062",
+      "order": 3,
+      "value": 11,
+      "confidence": 0.03515625
+    },
+    {
+      "programCode": "099062",
+      "order": 4,
+      "value": 14,
+      "confidence": 0.026041666666666668
+    },
+    {
+      "programCode": "099072",
+      "order": 1,
+      "value": 47,
+      "confidence": 0.1484375
+    },
+    {
+      "programCode": "099102",
+      "order": 1,
+      "value": 9,
+      "confidence": 0.22135416666666666
+    },
+    {
+      "programCode": "099102",
+      "order": 2,
+      "value": 47,
+      "confidence": 0.041666666666666685
+    },
+    {
+      "programCode": "099112",
+      "order": 1,
+      "value": 43,
+      "confidence": 0.05729166666666667
+    },
+    {
+      "programCode": "099112",
+      "order": 2,
+      "value": 44,
+      "confidence": 0.0013020833333333426
+    },
+    {
+      "programCode": "099112",
+      "order": 3,
+      "value": 11,
+      "confidence": 0.07682291666666667
+    },
+    {
+      "programCode": "099122",
+      "order": 1,
+      "value": 43,
+      "confidence": 0.04296875
+    },
+    {
+      "programCode": "099122",
+      "order": 2,
+      "value": 47,
+      "confidence": 0.013020833333333315
+    },
+    {
+      "programCode": "099132",
+      "order": 1,
+      "value": 33,
+      "confidence": 0.06380208333333333
+    },
+    {
+      "programCode": "099142",
+      "order": 1,
+      "value": 34,
+      "confidence": 0.048177083333333336
+    },
+    {
+      "programCode": "099152",
+      "order": 1,
+      "value": 6,
+      "confidence": 0.03515625
+    },
+    {
+      "programCode": "099152",
+      "order": 2,
+      "value": 11,
+      "confidence": 0.040364583333333336
+    },
+    {
+      "programCode": "099192",
+      "order": 1,
+      "value": 47,
+      "confidence": 0.1484375
+    },
+    {
+      "programCode": "099192",
+      "order": 2,
+      "value": 10,
+      "confidence": 0.06901041666666667
+    },
+    {
+      "programCode": "099192",
+      "order": 3,
+      "value": 11,
+      "confidence": 0.07682291666666667
+    },
+    {
+      "programCode": "099202",
+      "order": 1,
+      "value": 41,
+      "confidence": 0.0078125
+    },
+    {
+      "programCode": "099202",
+      "order": 2,
+      "value": 47,
+      "confidence": 0.041666666666666685
+    },
+    {
+      "programCode": "099212",
+      "order": 1,
+      "value": 31,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "099222",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.07161458333333333
+    },
+    {
+      "programCode": "099222",
+      "order": 2,
+      "value": 35,
+      "confidence": 0.048177083333333336
+    },
+    {
+      "programCode": "099232",
+      "order": 1,
+      "value": 8,
+      "confidence": 0.0013020833333333287
+    },
+    {
+      "programCode": "099232",
+      "order": 2,
+      "value": 9,
+      "confidence": 0.24869791666666666
+    },
+    {
+      "programCode": "099252",
+      "order": 1,
+      "value": 44,
+      "confidence": 0.2552083333333333
+    },
+    {
+      "programCode": "099252",
+      "order": 2,
+      "value": 8,
+      "confidence": 0.05208333333333333
+    },
+    {
+      "programCode": "099252",
+      "order": 3,
+      "value": 47,
+      "confidence": 0.005208333333333315
+    },
+    {
+      "programCode": "099322",
+      "order": 1,
+      "value": 46,
+      "confidence": 0.23177083333333334
+    },
+    {
+      "programCode": "099322",
+      "order": 2,
+      "value": 13,
+      "confidence": 0.08203125
+    },
+    {
+      "programCode": "099322",
+      "order": 3,
+      "value": 13,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "099332",
+      "order": 1,
+      "value": 9,
+      "confidence": 0.22916666666666666
+    },
+    {
+      "programCode": "099332",
+      "order": 2,
+      "value": 11,
+      "confidence": 0.040364583333333336
+    },
+    {
+      "programCode": "099352",
+      "order": 1,
+      "value": 12,
+      "confidence": 0.005208333333333333
+    },
+    {
+      "programCode": "099352",
+      "order": 2,
+      "value": 13,
+      "confidence": 0.06119791666666667
+    },
+    {
+      "programCode": "099382",
+      "order": 1,
+      "value": 20,
+      "confidence": 0.14453125
+    },
+    {
+      "programCode": "099392",
+      "order": 1,
+      "value": 9,
+      "confidence": 0.1953125
+    },
+    {
+      "programCode": "099392",
+      "order": 2,
+      "value": 11,
+      "confidence": 0.028645833333333332
+    },
+    {
+      "programCode": "099392",
+      "order": 3,
+      "value": 10,
+      "confidence": 0.006510416666666667
+    },
+    {
+      "programCode": "099412",
+      "order": 1,
+      "value": 37,
+      "confidence": 0.0859375
+    },
+    {
+      "programCode": "099422",
+      "order": 1,
+      "value": 30,
+      "confidence": 0.014322916666666664
+    },
+    {
+      "programCode": "100052",
+      "order": 1,
+      "value": 9,
+      "confidence": 0.2578125
+    },
+    {
+      "programCode": "100052",
+      "order": 2,
+      "value": 7,
+      "confidence": 0.03515625
+    },
+    {
+      "programCode": "100052",
+      "order": 3,
+      "value": 29,
+      "confidence": 0.15104166666666666
+    },
+    {
+      "programCode": "100062",
+      "order": 1,
+      "value": 10,
+      "confidence": 0.009114583333333334
+    },
+    {
+      "programCode": "100062",
+      "order": 2,
+      "value": 13,
+      "confidence": 0.08203125
+    },
+    {
+      "programCode": "100072",
+      "order": 1,
+      "value": 21,
+      "confidence": 0.005208333333333333
+    },
+    {
+      "programCode": "100072",
+      "order": 2,
+      "value": 11,
+      "confidence": 0.040364583333333336
+    },
+    {
+      "programCode": "100082",
+      "order": 1,
+      "value": 10,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "100112",
+      "order": 1,
+      "value": 6,
+      "confidence": 0.0546875
+    },
+    {
+      "programCode": "100112",
+      "order": 2,
+      "value": 11,
+      "confidence": 0.040364583333333336
+    },
+    {
+      "programCode": "100112",
+      "order": 3,
+      "value": 10,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "100142",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.033854166666666664
+    },
+    {
+      "programCode": "100142",
+      "order": 2,
+      "value": 1,
+      "confidence": 0.0013020833333333356
+    },
+    {
+      "programCode": "100152",
+      "order": 1,
+      "value": 7,
+      "confidence": 0.10416666666666667
+    },
+    {
+      "programCode": "100152",
+      "order": 2,
+      "value": 8,
+      "confidence": 0.05208333333333333
+    },
+    {
+      "programCode": "100192",
+      "order": 1,
+      "value": 10,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "100192",
+      "order": 2,
+      "value": 6,
+      "confidence": 0.19921875
+    },
+    {
+      "programCode": "100192",
+      "order": 3,
+      "value": 73,
+      "confidence": 0.0013020833333333426
+    },
+    {
+      "programCode": "100202",
+      "order": 1,
+      "value": 7,
+      "confidence": 0.11458333333333333
+    },
+    {
+      "programCode": "100212",
+      "order": 1,
+      "value": 29,
+      "confidence": 0.16796875
+    },
+    {
+      "programCode": "100242",
+      "order": 1,
+      "value": null,
+      "confidence": 1
+    },
+    {
+      "programCode": "100242",
+      "order": 2,
+      "value": 2,
+      "confidence": 0.17578125
+    },
+    {
+      "programCode": "100242",
+      "order": 3,
+      "value": 9,
+      "confidence": 0.20833333333333334
+    },
+    {
+      "programCode": "100252",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.03125
+    },
+    {
+      "programCode": "100272",
+      "order": 1,
+      "value": 10,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "100282",
+      "order": 1,
+      "value": 33,
+      "confidence": 0.048177083333333336
+    },
+    {
+      "programCode": "100312",
+      "order": 1,
+      "value": 33,
+      "confidence": 0.0625
+    },
+    {
+      "programCode": "100352",
+      "order": 1,
+      "value": 6,
+      "confidence": 0.19661458333333334
+    },
+    {
+      "programCode": "100352",
+      "order": 2,
+      "value": 10,
+      "confidence": 0.036458333333333336
+    },
+    {
+      "programCode": "100372",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.002604166666666666
+    },
+    {
+      "programCode": "100372",
+      "order": 2,
+      "value": 10,
+      "confidence": 0.036458333333333336
+    },
+    {
+      "programCode": "101062",
+      "order": 1,
+      "value": 38,
+      "confidence": 0.07421875
+    },
+    {
+      "programCode": "101072",
+      "order": 1,
+      "value": 37,
+      "confidence": 0.06640625
+    },
+    {
+      "programCode": "101072",
+      "order": 2,
+      "value": 27,
+      "confidence": 0.1640625
+    },
+    {
+      "programCode": "101072",
+      "order": 3,
+      "value": 10,
+      "confidence": 0.09765625
+    },
+    {
+      "programCode": "101112",
+      "order": 1,
+      "value": 28,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "101162",
+      "order": 1,
+      "value": 15,
+      "confidence": 0.057291666666666664
+    },
+    {
+      "programCode": "101192",
+      "order": 1,
+      "value": 47,
+      "confidence": 0.01302083333333337
+    },
+    {
+      "programCode": "101202",
+      "order": 1,
+      "value": 47,
+      "confidence": 0.01302083333333337
+    },
+    {
+      "programCode": "101272",
+      "order": 1,
+      "value": 33,
+      "confidence": 0.07421875
+    },
+    {
+      "programCode": "101342",
+      "order": 1,
+      "value": null,
+      "confidence": 1
+    },
+    {
+      "programCode": "101342",
+      "order": 2,
+      "value": null,
+      "confidence": 1
+    },
+    {
+      "programCode": "101352",
+      "order": 1,
+      "value": 77,
+      "confidence": 0.015625
+    },
+    {
+      "programCode": "108032",
+      "order": 1,
+      "value": 13,
+      "confidence": 0.036458333333333336
+    },
+    {
+      "programCode": "108032",
+      "order": 2,
+      "value": 51,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "108032",
+      "order": 3,
+      "value": 13,
+      "confidence": 0.005208333333333333
+    },
+    {
+      "programCode": "108102",
+      "order": 1,
+      "value": 7,
+      "confidence": 0.12760416666666666
+    },
+    {
+      "programCode": "109022",
+      "order": 1,
+      "value": 15,
+      "confidence": 0.03385416666666667
+    },
+    {
+      "programCode": "109022",
+      "order": 2,
+      "value": null,
+      "confidence": 1
+    },
+    {
+      "programCode": "109072",
+      "order": 1,
+      "value": 10,
+      "confidence": 0.09765625
+    },
+    {
+      "programCode": "109072",
+      "order": 2,
+      "value": 25,
+      "confidence": 0.09374999999999999
+    },
+    {
+      "programCode": "109172",
+      "order": 1,
+      "value": 44,
+      "confidence": 0.028645833333333315
+    },
+    {
+      "programCode": "109172",
+      "order": 2,
+      "value": null,
+      "confidence": 1
+    },
+    {
+      "programCode": "109182",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.0390625
+    },
+    {
+      "programCode": "109182",
+      "order": 2,
+      "value": null,
+      "confidence": 1
+    },
+    {
+      "programCode": "109192",
+      "order": 1,
+      "value": 28,
+      "confidence": 0.08984375
+    },
+    {
+      "programCode": "109192",
+      "order": 2,
+      "value": 54,
+      "confidence": 0.14453125
+    },
+    {
+      "programCode": "110122",
+      "order": 1,
+      "value": 7,
+      "confidence": 0.13020833333333334
+    },
+    {
+      "programCode": "110142",
+      "order": 1,
+      "value": 7,
+      "confidence": 0.13020833333333334
+    },
+    {
+      "programCode": "110152",
+      "order": 1,
+      "value": 7,
+      "confidence": 0.14322916666666666
+    },
+    {
+      "programCode": "110212",
+      "order": 1,
+      "value": 8,
+      "confidence": 0.08854166666666669
+    },
+    {
+      "programCode": "113072",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.0390625
+    },
+    {
+      "programCode": "130072",
+      "order": 1,
+      "value": 10,
+      "confidence": 0.09635416666666666
+    },
+    {
+      "programCode": "130202",
+      "order": 1,
+      "value": null,
+      "confidence": 1
+    },
+    {
+      "programCode": "130202",
+      "order": 2,
+      "value": 6,
+      "confidence": 0.23177083333333334
+    },
+    {
+      "programCode": "134032",
+      "order": 1,
+      "value": 9,
+      "confidence": 0.22786458333333334
+    },
+    {
+      "programCode": "134032",
+      "order": 2,
+      "value": 4,
+      "confidence": 0.23046875
+    },
+    {
+      "programCode": "134032",
+      "order": 3,
+      "value": 1,
+      "confidence": 0.006510416666666664
+    },
+    {
+      "programCode": "134072",
+      "order": 1,
+      "value": 2,
+      "confidence": 0.15755208333333334
+    },
+    {
+      "programCode": "134072",
+      "order": 2,
+      "value": 5,
+      "confidence": 0.13671875
+    },
+    {
+      "programCode": "134072",
+      "order": 3,
+      "value": 26,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "134102",
+      "order": 1,
+      "value": 17,
+      "confidence": 0.03645833333333333
+    },
+    {
+      "programCode": "134122",
+      "order": 1,
+      "value": 10,
+      "confidence": 0.03645833333333333
+    },
+    {
+      "programCode": "134122",
+      "order": 2,
+      "value": 7,
+      "confidence": 0.1171875
+    },
+    {
+      "programCode": "134122",
+      "order": 3,
+      "value": 1,
+      "confidence": 0
+    },
+    {
+      "programCode": "134172",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.002604166666666666
+    },
+    {
+      "programCode": "134212",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.006510416666666666
+    },
+    {
+      "programCode": "134222",
+      "order": 1,
+      "value": 8,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "134232",
+      "order": 1,
+      "value": 0,
+      "confidence": 0.01953125
+    },
+    {
+      "programCode": "134312",
+      "order": 1,
+      "value": 21,
+      "confidence": 0.06901041666666667
+    },
+    {
+      "programCode": "134342",
+      "order": 1,
+      "value": 20,
+      "confidence": 0.15234375
+    },
+    {
+      "programCode": "134372",
+      "order": 1,
+      "value": 21,
+      "confidence": 0.06901041666666667
+    },
+    {
+      "programCode": "134402",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.0078125
+    },
+    {
+      "programCode": "150022",
+      "order": 1,
+      "value": 23,
+      "confidence": 0.07421875
+    },
+    {
+      "programCode": "150022",
+      "order": 2,
+      "value": 3,
+      "confidence": 0.06640625
+    },
+    {
+      "programCode": "150032",
+      "order": 1,
+      "value": 24,
+      "confidence": 0.15625
+    },
+    {
+      "programCode": "150032",
+      "order": 2,
+      "value": 6,
+      "confidence": 0.20833333333333331
+    },
+    {
+      "programCode": "150042",
+      "order": 1,
+      "value": null,
+      "confidence": 1
+    },
+    {
+      "programCode": "150052",
+      "order": 1,
+      "value": 22,
+      "confidence": 0.15104166666666666
+    },
+    {
+      "programCode": "150082",
+      "order": 1,
+      "value": 8,
+      "confidence": 0.11979166666666667
+    },
+    {
+      "programCode": "150082",
+      "order": 2,
+      "value": 1,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "150102",
+      "order": 1,
+      "value": 7,
+      "confidence": 0.13020833333333331
+    },
+    {
+      "programCode": "150102",
+      "order": 2,
+      "value": 9,
+      "confidence": 0.20833333333333334
+    },
+    {
+      "programCode": "150112",
+      "order": 1,
+      "value": 18,
+      "confidence": 0.005208333333333334
+    },
+    {
+      "programCode": "150112",
+      "order": 2,
+      "value": 9,
+      "confidence": 0.19791666666666669
+    },
+    {
+      "programCode": "150122",
+      "order": 1,
+      "value": 1,
+      "confidence": 0.03515625
+    },
+    {
+      "programCode": "150122",
+      "order": 2,
+      "value": 9,
+      "confidence": 0.2421875
+    },
+    {
+      "programCode": "150122",
+      "order": 3,
+      "value": 7,
+      "confidence": 0.125
+    },
+    {
+      "programCode": "150162",
+      "order": 1,
+      "value": 77,
+      "confidence": 0.04036458333333334
+    },
+    {
+      "programCode": "150162",
+      "order": 2,
+      "value": 5,
+      "confidence": 0.12630208333333334
+    },
+    {
+      "programCode": "150162",
+      "order": 3,
+      "value": 43,
+      "confidence": 0.010416666666666685
+    },
+    {
+      "programCode": "151062",
+      "order": 1,
+      "value": 6,
+      "confidence": 0.19140625
+    },
+    {
+      "programCode": "151062",
+      "order": 2,
+      "value": 1,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "151072",
+      "order": 1,
+      "value": 10,
+      "confidence": 0.0390625
+    },
+    {
+      "programCode": "151072",
+      "order": 2,
+      "value": 43,
+      "confidence": 0.0026041666666666574
+    },
+    {
+      "programCode": "151072",
+      "order": 3,
+      "value": 1,
+      "confidence": 0.006510416666666664
+    },
+    {
+      "programCode": "151082",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.0078125
+    },
+    {
+      "programCode": "151092",
+      "order": 1,
+      "value": 0,
+      "confidence": 0.01953125
+    },
+    {
+      "programCode": "151092",
+      "order": 2,
+      "value": 44,
+      "confidence": 0
+    },
+    {
+      "programCode": "151112",
+      "order": 1,
+      "value": 47,
+      "confidence": 0.006510416666666657
+    },
+    {
+      "programCode": "151112",
+      "order": 2,
+      "value": 9,
+      "confidence": 0.19791666666666669
+    },
+    {
+      "programCode": "151152",
+      "order": 1,
+      "value": 27,
+      "confidence": 0.16015625
+    },
+    {
+      "programCode": "151162",
+      "order": 1,
+      "value": null,
+      "confidence": 1
+    },
+    {
+      "programCode": "151162",
+      "order": 2,
+      "value": null,
+      "confidence": 1
+    },
+    {
+      "programCode": "151172",
+      "order": 1,
+      "value": 5,
+      "confidence": 0.11588541666666666
+    },
+    {
+      "programCode": "151172",
+      "order": 2,
+      "value": 4,
+      "confidence": 0.040364583333333315
+    },
+    {
+      "programCode": "151172",
+      "order": 3,
+      "value": 35,
+      "confidence": 0.06640625
+    },
+    {
+      "programCode": "151192",
+      "order": 1,
+      "value": 11,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "152012",
+      "order": 1,
+      "value": 25,
+      "confidence": 0.14973958333333334
+    },
+    {
+      "programCode": "152012",
+      "order": 2,
+      "value": 55,
+      "confidence": 0.14453125
+    },
+    {
+      "programCode": "152012",
+      "order": 3,
+      "value": 29,
+      "confidence": 0.16015625
+    },
+    {
+      "programCode": "152032",
+      "order": 1,
+      "value": 40,
+      "confidence": 0.2421875
+    },
+    {
+      "programCode": "152092",
+      "order": 1,
+      "value": 28,
+      "confidence": 0.0625
+    },
+    {
+      "programCode": "153062",
+      "order": 1,
+      "value": 8,
+      "confidence": 0.09375
+    },
+    {
+      "programCode": "153102",
+      "order": 1,
+      "value": 10,
+      "confidence": 0.0234375
+    },
+    {
+      "programCode": "153102",
+      "order": 2,
+      "value": 47,
+      "confidence": 0.01171875
+    },
+    {
+      "programCode": "153132",
+      "order": 1,
+      "value": 10,
+      "confidence": 0.00390625
+    },
+    {
+      "programCode": "153202",
+      "order": 1,
+      "value": 22,
+      "confidence": 0.16927083333333334
+    },
+    {
+      "programCode": "153202",
+      "order": 2,
+      "value": 10,
+      "confidence": 0.09765625
+    }
+  ]
+}

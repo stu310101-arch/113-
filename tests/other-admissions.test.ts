@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import {
-  JCTV_114_ENTRIES,
+  JCTV_113_ENTRIES,
   OTHER_ADMISSION_ENTRIES,
   OTHER_ADMISSION_SOURCES,
 } from "../config/otherAdmissions";
@@ -23,10 +23,10 @@ describe("其他招生管道資料", () => {
     );
   });
 
-  it("JCTV 114 名單保留官方 59 個三碼與法律名稱", () => {
-    expect(JCTV_114_ENTRIES).toHaveLength(59);
-    expect(new Set(JCTV_114_ENTRIES.map((entry) => entry.code)).size).toBe(59);
-    expect(JCTV_114_ENTRIES).toEqual(
+  it("JCTV 113 名單保留官方 59 個三碼與法律名稱", () => {
+    expect(JCTV_113_ENTRIES).toHaveLength(59);
+    expect(new Set(JCTV_113_ENTRIES.map((entry) => entry.code)).size).toBe(59);
+    expect(JCTV_113_ENTRIES).toEqual(
       expect.arrayContaining([
         expect.objectContaining({
           code: "101",
@@ -48,7 +48,7 @@ describe("其他招生管道資料", () => {
     );
   });
 
-  it("國防醫學院 114 校名與現名都能由索引找到", () => {
+  it("國防醫學院校名與現名都能由索引找到", () => {
     const school = OTHER_ADMISSION_ENTRIES.find(
       (entry) => entry.id === "military-7",
     );
@@ -60,7 +60,7 @@ describe("其他招生管道資料", () => {
   it("避免把非學士或非學測管道誤解為 CAC 回測資料", () => {
     expect(
       OTHER_ADMISSION_ENTRIES.find((entry) => entry.id === "tpa")?.note,
-    ).toBe("114 為二年制專科警員班，非學士班且不採學測。");
+    ).toBe("113 為二年制專科警員班，非學士班且不採學測。");
     expect(
       ["dila", "tcpa", "nou", "ouk"].map(
         (id) => OTHER_ADMISSION_ENTRIES.find((entry) => entry.id === id)?.note,
@@ -90,12 +90,12 @@ describe("其他招生管道資料", () => {
       ]),
     );
     expect(OTHER_ADMISSION_SOURCES.military.url).toContain("mnd.gov.tw");
-    expect(OTHER_ADMISSION_SOURCES.cac.url).toContain("cac.edu.tw/apply114");
+    expect(OTHER_ADMISSION_SOURCES.cac.url).toContain("/113/");
     expect(OTHER_ADMISSION_SOURCES.policeUniversity.url).toContain(
       "daa.cpu.edu.tw",
     );
     expect(OTHER_ADMISSION_SOURCES.technology.url).toContain(
-      "academicYear=114",
+      "academicYear=113",
     );
     expect(OTHER_ADMISSION_SOURCES.moe.url).toBe(
       "https://udb.moe.edu.tw/ulist/Resource",

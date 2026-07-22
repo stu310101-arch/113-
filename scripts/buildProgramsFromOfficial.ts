@@ -3,7 +3,7 @@ import { resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import sharp from "sharp";
 import {
-  scoreFor114Standard,
+  scoreFor113Standard,
   scoreForEnglishListening,
 } from "../lib/subjects.ts";
 import type {
@@ -128,9 +128,12 @@ type ReviewEntry = {
 };
 
 type ProgramOverride = {
+  resolvedScreeningRules?: ScreeningRule[];
+  resolvedRequirements?: SubjectRequirement[];
   screeningVariants?: ProgramScreeningVariant[];
   additionalScreeningRules?: AdditionalScreeningRule[];
   specialScreeningGroups?: SpecialScreeningGroup[];
+  officialThresholdStatus?: "available" | "dash";
   reviewReasons?: string[];
 };
 
@@ -154,9 +157,9 @@ type CropRequest = {
 };
 
 const EXPECTED_SCHOOL_COUNT = 66;
-const EXPECTED_PROGRAM_COUNT = 2168;
-const EXPECTED_APCS_PROGRAM_COUNT = 60;
-const EXPECTED_ART_EXAM_PROGRAM_COUNT = 70;
+const EXPECTED_PROGRAM_COUNT = 2208;
+const EXPECTED_APCS_PROGRAM_COUNT = 54;
+const EXPECTED_ART_EXAM_PROGRAM_COUNT = 65;
 const MAX_ORDER_COLUMNS = 12;
 const OFFICIAL_DASH_REASON =
   "官方「通過倍率篩選最低級分」欄為 --，沒有數值可供自動判定。";
@@ -216,27 +219,30 @@ const SPECIAL_SCREENING_DETAILS_BY_CODE: Readonly<
   ],
 };
 
-const catalogUrl = new URL("../work/official-114/catalog.json", import.meta.url);
-const ocrDirectoryUrl = new URL("../work/official-114/ocr/", import.meta.url);
-const imageDirectoryUrl = new URL("../work/official-114/images/", import.meta.url);
-const detailDirectoryUrl = new URL("../work/official-114/details/", import.meta.url);
-const sourceIndexUrl = new URL("../data/sources_114.json", import.meta.url);
-const outputUrl = new URL("../data/programs_114.json", import.meta.url);
-const reviewUrl = new URL("../work/official-114/review.json", import.meta.url);
+const catalogUrl = new URL("../work/official-113/catalog.json", import.meta.url);
+const ocrDirectoryUrl = new URL("../work/official-113/ocr/", import.meta.url);
+const imageDirectoryUrl = new URL("../work/official-113/images/", import.meta.url);
+const sourceIndexUrl = new URL("../data/sources_113.json", import.meta.url);
+const outputUrl = new URL("../data/programs_113.json", import.meta.url);
+const reviewUrl = new URL("../work/official-113/review.json", import.meta.url);
 const cellOcrUrl = new URL(
-  "../work/official-114/threshold-cell-ocr.json",
+  "../work/official-113/threshold-cell-ocr.json",
+  import.meta.url,
+);
+const thresholdVisionUrl = new URL(
+  "../data/official_threshold_vision_113.json",
   import.meta.url,
 );
 const thresholdOverrideUrl = new URL(
-  "../data/official_threshold_overrides_114.json",
+  "../data/official_threshold_overrides_113.json",
   import.meta.url,
 );
 const programOverrideUrl = new URL(
-  "../data/official_program_overrides_114.json",
+  "../data/official_program_overrides_113.json",
   import.meta.url,
 );
 const cellDirectoryUrl = new URL(
-  "../work/official-114/threshold-cells/",
+  "../work/official-113/threshold-cells/",
   import.meta.url,
 );
 
@@ -432,7 +438,16 @@ function deriveRequirements(items: readonly CatalogItem[]): RequirementDerivatio
   const requirements: SubjectRequirement[] = [];
   const issues: string[] = [];
   for (const item of items) {
-    const rawStandard = normalize(item.standard);
+    let rawStandard = normalize(item.standard);
+    if (rawStandard.startsWith("未解析:")) {
+      const ocr = rawStandard.slice("未解析:".length);
+      if (ocr.includes("頂")) rawStandard = "頂標";
+      else if (/前|月刂|刖/u.test(ocr)) rawStandard = "前標";
+      else if (ocr.includes("均")) rawStandard = "均標";
+      else if (ocr.includes("後")) rawStandard = "後標";
+      else if (/底|厎|奃|丿氐/u.test(ocr)) rawStandard = "底標";
+      else if (/^[ABC]$/u.test(ocr)) rawStandard = `${ocr}級`;
+    }
     if (!rawStandard || /^-+$/.test(rawStandard)) continue;
     const subjects = parseSubjectsFromLabel(item.label);
     if (
@@ -447,6 +462,10 @@ function deriveRequirements(items: readonly CatalogItem[]): RequirementDerivatio
         minScore: scoreForEnglishListening(standard),
         rawText: `${item.label}${item.standard}`,
       });
+      continue;
+    }
+    if (subjects?.length === 1 && subjects[0] === "英聽") {
+      issues.push(`無法解析英聽檢定：${item.label}:${item.standard}`);
       continue;
     }
     if (
@@ -471,7 +490,7 @@ function deriveRequirements(items: readonly CatalogItem[]): RequirementDerivatio
     requirements.push({
       subject,
       standard,
-      minScore: scoreFor114Standard(subject, standard),
+      minScore: scoreFor113Standard(subject, standard),
       rawText: `${item.label}${item.standard}`,
     });
   }
@@ -713,6 +732,7 @@ function thresholdScoresForProgram(
   index: OcrIndex | null,
   geometry: ImageGeometry | null,
   targetedCells: ReadonlyMap<string, TargetedCellOcr>,
+  thresholdVision: ReadonlyMap<string, number | null>,
   thresholdOverrides: ReadonlyMap<string, number | null>,
 ): { scores: Array<number | null> | null; reason?: string } {
   if (!index) return { scores: null, reason: "缺少可用的官方表格 OCR" };
@@ -774,6 +794,16 @@ function thresholdScoresForProgram(
       unique = targetedScoreCandidates(
         targetedCells.get(`${programCode}:${order + 1}`),
       ).filter((score) => score >= 0 && score <= maximum);
+    }
+    if (unique.length !== 1 && thresholdVision.has(overrideKey)) {
+      const visionValue = thresholdVision.get(overrideKey);
+      if (visionValue === null) {
+        scores.push(null);
+        continue;
+      }
+      if (visionValue !== undefined && visionValue >= 0 && visionValue <= maximum) {
+        unique = [visionValue];
+      }
     }
     if (unique.length !== 1) {
       return {
@@ -897,27 +927,39 @@ async function readProgramOverrides(): Promise<Map<string, ProgramOverride>> {
     academicYear?: number;
     programs?: Record<string, ProgramOverride>;
   }>(programOverrideUrl);
-  if (document.academicYear !== 114) {
-    throw new Error("官方校系人工覆核檔 academicYear 必須是 114");
+  if (document.academicYear !== 113) {
+    throw new Error("官方校系人工覆核檔 academicYear 必須是 113");
   }
   return new Map(Object.entries(document.programs ?? {}));
 }
 
-async function readApcsDetails(
-  programs: readonly CatalogProgram[],
-): Promise<Map<string, ApcsDetail>> {
-  const entries = await Promise.all(
-    programs
-      .filter((program) => program.raw?.requiresApcs === true)
-      .map(async (program) => {
-        const html = await readFile(
-          new URL(`${program.programCode}.html`, detailDirectoryUrl),
-          "utf8",
-        );
-        return [program.programCode, parseApcsDetail(html)] as const;
-      }),
-  );
-  return new Map(entries);
+async function readApcsDetails(): Promise<Map<string, ApcsDetail>> {
+  return new Map();
+}
+
+async function readThresholdVision(): Promise<Map<string, number | null>> {
+  try {
+    const document = await readJson<{
+      academicYear?: number;
+      cells?: Array<{
+        programCode: string;
+        order: number;
+        value: number | null;
+        confidence: number;
+      }>;
+    }>(thresholdVisionUrl);
+    if (document.academicYear !== 113) return new Map();
+    return new Map(
+      (document.cells ?? [])
+        .filter((cell) => cell.value === null || cell.confidence >= 0.07)
+        .map((cell) => [
+          `${cell.programCode}-${cell.order}`,
+          cell.value,
+        ]),
+    );
+  } catch {
+    return new Map();
+  }
 }
 
 async function writeJsonAtomically(url: URL, value: unknown): Promise<void> {
@@ -986,8 +1028,11 @@ async function writeThresholdCellCrops(requests: readonly CropRequest[]): Promis
       .sharpen()
       .png()
       .toFile(request.imagePath);
-    const tailLeft = request.left + Math.floor(request.width * 0.48);
-    const tailWidth = request.left + request.width - tailLeft;
+    // The score is centered around 55%-70% of the official order column. Crop
+    // that band tightly so the OCR recognizer sees only the one- or two-digit
+    // minimum score instead of the adjacent Chinese subject label.
+    const tailLeft = request.left + Math.floor(request.width * 0.53);
+    const tailWidth = Math.max(1, Math.floor(request.width * 0.23));
     await sharp(sourcePath)
       .extract({
         left: tailLeft,
@@ -1031,7 +1076,7 @@ function assertCatalog(catalog: Catalog): void {
     (program) => typeof program.raw?.requiresApcs === "boolean",
   );
   if (
-    catalog.academicYear !== 114 ||
+    catalog.academicYear !== 113 ||
     catalog.declaredSchoolCount !== EXPECTED_SCHOOL_COUNT ||
     catalog.declaredProgramCount !== EXPECTED_PROGRAM_COUNT ||
     catalog.programs.length !== EXPECTED_PROGRAM_COUNT ||
@@ -1069,9 +1114,10 @@ async function main(): Promise<void> {
   const ocrBySchool = new Map<string, OcrIndex | null>();
   const geometryBySchool = new Map<string, ImageGeometry | null>();
   const targetedCells = await readTargetedCells();
+  const thresholdVision = await readThresholdVision();
   const thresholdOverrides = await readThresholdOverrides();
   const programOverrides = await readProgramOverrides();
-  const apcsDetails = await readApcsDetails(catalog.programs);
+  const apcsDetails = await readApcsDetails();
   for (const schoolId of sourceBySchool.keys()) {
     ocrBySchool.set(schoolId, await readOcrIndex(schoolId));
     geometryBySchool.set(schoolId, await readImageGeometry(schoolId));
@@ -1097,7 +1143,7 @@ async function main(): Promise<void> {
     ) {
       console.warn(
         `校碼 ${catalogProgram.schoolId} 校系頁現名為 ${catalogProgram.schoolName}；` +
-          `114 招生資料保留歷史名稱 ${sourceIndex.schoolName}`,
+          `113 招生資料保留歷史名稱 ${sourceIndex.schoolName}`,
       );
       renamedSchoolIds.add(catalogProgram.schoolId);
     }
@@ -1124,30 +1170,39 @@ async function main(): Promise<void> {
       ocrBySchool.get(catalogProgram.schoolId) ?? null,
       geometryBySchool.get(catalogProgram.schoolId) ?? null,
       targetedCells,
+      thresholdVision,
       thresholdOverrides,
     );
     const officialThresholdStatus =
-      threshold.scores &&
+      programOverride?.officialThresholdStatus ??
+      (threshold.scores &&
       threshold.scores.length > 0 &&
       threshold.scores.every((score) => score === null)
         ? "dash"
-        : undefined;
+        : undefined);
     const hasNoScreeningMultiplier =
       ruleDerivation.rules.length === 0 && ruleDerivation.issues.length === 0;
+    const effectiveRequirements =
+      programOverride?.resolvedRequirements ?? requirementDerivation.requirements;
     const requirementOnly =
-      hasNoScreeningMultiplier && requirementDerivation.requirements.length > 0;
-    let screeningRules = requiresApcs
-      ? []
-      : hasNoScreeningMultiplier
+      programOverride?.resolvedScreeningRules !== undefined
+        ? programOverride.resolvedScreeningRules.length === 0 &&
+          effectiveRequirements.length > 0
+        : hasNoScreeningMultiplier && effectiveRequirements.length > 0;
+    let screeningRules =
+      programOverride?.resolvedScreeningRules ??
+      (requiresApcs
         ? []
-        : threshold.scores
-          ? makeRules(ruleDerivation.rules, threshold.scores)
-          : null;
+        : hasNoScreeningMultiplier
+          ? []
+          : threshold.scores
+            ? makeRules(ruleDerivation.rules, threshold.scores)
+            : null);
     const generatedApcsRules =
       apcsRuleDerivation && threshold.scores
         ? makeAdditionalRules(apcsRuleDerivation.rules, threshold.scores)
         : [];
-    const specialScreeningReasons = uniqueStrings([
+    const parsedSpecialScreeningReasons = uniqueStrings([
       ...(requiresArtExam
         ? ["需特殊檢定（術科），詳情請至官方網站查詢"]
         : []),
@@ -1163,6 +1218,11 @@ async function main(): Promise<void> {
         : []),
       ...(officialThresholdStatus === "dash" ? [OFFICIAL_DASH_REASON] : []),
     ]);
+    const specialScreeningReasons = requiresApcs
+      ? parsedSpecialScreeningReasons.filter((reason) =>
+          reason.startsWith("需特殊檢定（APCS）"),
+        )
+      : parsedSpecialScreeningReasons;
     const ordinaryReviewReasons = uniqueStrings([
       ...ruleDerivation.issues,
       ...requirementDerivation.issues,
@@ -1233,7 +1293,7 @@ async function main(): Promise<void> {
       programDetailUrl: catalogProgram.detailUrl,
     };
     const program: Program = {
-      year: 114,
+      year: 113,
       schoolId: catalogProgram.schoolId,
       schoolName: sourceIndex.schoolName,
       programCode: catalogProgram.programCode,
@@ -1241,7 +1301,7 @@ async function main(): Promise<void> {
       ...(catalogProgram.quota === null ? {} : { quota: catalogProgram.quota }),
       groupTags: deriveGroupTags(catalogProgram),
       departmentKeywords: [],
-      requirements: requirementDerivation.requirements,
+      requirements: effectiveRequirements,
       screeningRules: screeningRules ?? [],
       ...(hasScreeningVariants ? { screeningVariants } : {}),
       ...(additionalScreeningRules.length
@@ -1299,7 +1359,7 @@ async function main(): Promise<void> {
   }
   await writeJsonAtomically(outputUrl, programs);
   await writeJsonAtomically(reviewUrl, {
-    academicYear: 114,
+    academicYear: 113,
     generatedAt: new Date().toISOString(),
     officialSchoolCount: validation.schoolCount,
     officialProgramCount: validation.programCount,
@@ -1325,7 +1385,7 @@ const entryUrl = process.argv[1]
   : undefined;
 if (entryUrl === import.meta.url) {
   main().catch((error: unknown) => {
-    console.error(error instanceof Error ? error.message : error);
+    console.error(error instanceof Error ? error.stack ?? error.message : error);
     process.exitCode = 1;
   });
 }

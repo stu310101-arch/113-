@@ -2,6 +2,8 @@
 param(
   [string]$SourcesPath,
   [string]$WorkRoot,
+  [string]$ImageDirectory,
+  [string]$OcrDirectory,
   [Alias("SchoolIds")]
   [string[]]$SchoolId,
   [ValidateRange(0, 60000)]
@@ -10,6 +12,7 @@ param(
   [int]$MaximumAttempts = 4,
   [ValidateRange(5, 300)]
   [int]$RequestTimeoutSeconds = 30,
+  [string]$RecognizerLanguageTag = "zh-Hant-TW",
   [switch]$Force,
   [switch]$RefreshImages,
   [string]$CellManifestPath
@@ -20,16 +23,16 @@ $ErrorActionPreference = "Stop"
 $ProgressPreference = "SilentlyContinue"
 
 $script:SchemaVersion = 1
-$script:RecognizerLanguageTag = "zh-Hant-TW"
+$script:RecognizerLanguageTag = $RecognizerLanguageTag
 $script:LastRequestAtUtc = $null
 $script:Utf8WithoutBom = New-Object System.Text.UTF8Encoding($false)
 
 $scriptDirectory = Split-Path -Parent $MyInvocation.MyCommand.Path
 if ([string]::IsNullOrWhiteSpace($SourcesPath)) {
-  $SourcesPath = Join-Path $scriptDirectory "..\data\sources_114.json"
+  $SourcesPath = Join-Path $scriptDirectory "..\data\sources_113.json"
 }
 if ([string]::IsNullOrWhiteSpace($WorkRoot)) {
-  $WorkRoot = Join-Path $scriptDirectory "..\work\official-114"
+  $WorkRoot = Join-Path $scriptDirectory "..\work\official-113"
 }
 
 function Resolve-FullPath {
@@ -206,7 +209,7 @@ function Save-OfficialImageWithRetry {
         -TimeoutSec $RequestTimeoutSeconds `
         -Headers @{
           Accept = 'image/png,image/*;q=0.9,*/*;q=0.5'
-          'User-Agent' = 'CAC-114-official-report-ocr/1.0'
+          'User-Agent' = 'CAC-113-official-report-ocr/1.0'
         }
 
       if (-not (Test-PngSignature -Path $temporaryPath)) {
@@ -463,8 +466,18 @@ function Invoke-OcrWithRetry {
 
 $SourcesPath = Resolve-FullPath -Path $SourcesPath
 $WorkRoot = Resolve-FullPath -Path $WorkRoot
-$imageDirectory = Join-Path $WorkRoot 'images'
-$ocrDirectory = Join-Path $WorkRoot 'ocr'
+if ([string]::IsNullOrWhiteSpace($ImageDirectory)) {
+  $imageDirectory = Join-Path $WorkRoot 'images'
+}
+else {
+  $imageDirectory = Resolve-FullPath -Path $ImageDirectory
+}
+if ([string]::IsNullOrWhiteSpace($OcrDirectory)) {
+  $ocrDirectory = Join-Path $WorkRoot 'ocr'
+}
+else {
+  $ocrDirectory = Resolve-FullPath -Path $OcrDirectory
+}
 [System.IO.Directory]::CreateDirectory($imageDirectory) | Out-Null
 [System.IO.Directory]::CreateDirectory($ocrDirectory) | Out-Null
 
@@ -566,6 +579,8 @@ if (-not [string]::IsNullOrWhiteSpace($CellManifestPath)) {
         tailImagePath = $tailPath
         status = 'success'
         text = "$mainText $tailText".Trim()
+        mainText = $mainText
+        tailText = $tailText
         lines = @($ocr.lines) + @($tailOcr.lines)
       }
     }
@@ -659,7 +674,7 @@ foreach ($source in $sources) {
     $success = [pscustomobject][ordered]@{
       schemaVersion = $script:SchemaVersion
       status = 'success'
-      year = 114
+      year = 113
       schoolId = $id
       source = [pscustomobject][ordered]@{
         reportImageUrl = $imageUrl
@@ -698,7 +713,7 @@ foreach ($source in $sources) {
     $failure = [pscustomobject][ordered]@{
       schemaVersion = $script:SchemaVersion
       status = 'error'
-      year = 114
+      year = 113
       schoolId = $id
       source = [pscustomobject][ordered]@{
         reportImageUrl = $imageUrl
