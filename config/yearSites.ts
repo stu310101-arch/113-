@@ -1,3 +1,5 @@
+import { transferProgramReferences } from "../lib/yearProgramSelection";
+
 export const ADMISSION_YEARS = ["113", "114", "115"] as const;
 
 export type AdmissionYear = (typeof ADMISSION_YEARS)[number];
@@ -19,6 +21,14 @@ const TRANSFERABLE_QUERY_PARAM_KEYS = [
   "ac",
   "ap",
   "gender",
+  "filterBy",
+  "group",
+  "academicCategory",
+  "learningGroup",
+  "schoolMode",
+  "schoolGroup",
+  "school",
+  "schoolIds",
 ] as const;
 
 function normalizeSearchParams(
@@ -34,16 +44,36 @@ function normalizeSearchParams(
 export function buildYearResultsUrl(
   targetYear: AdmissionYear,
   searchParams: URLSearchParams | string,
+  sourceYear: AdmissionYear,
 ): string {
   const sourceParams = normalizeSearchParams(searchParams);
   const transferableParams = new URLSearchParams();
 
   TRANSFERABLE_QUERY_PARAM_KEYS.forEach((key) => {
-    const value = sourceParams.get(key);
-    if (value !== null && value.trim() !== "") {
-      transferableParams.set(key, value);
-    }
+    sourceParams.getAll(key).forEach((value) => {
+      if (value.trim() !== "") transferableParams.append(key, value);
+    });
   });
+
+  for (const group of ["natural", "social"] as const) {
+    const mode = sourceParams.get(`${group}Mode`);
+    if (mode === "all" || mode === "none") {
+      transferableParams.set(`${group}Mode`, mode);
+    } else if (mode === "include" || mode === "exclude") {
+      const references = [
+        ...sourceParams.getAll(group).map((code) => `${sourceYear}:${code}`),
+        ...sourceParams.getAll(`${group}Pending`),
+      ];
+      const { codes, pending } = transferProgramReferences(references, targetYear);
+      // Keep an empty include explicit: no matching departments means zero,
+      // never an absent restriction that would select every department.
+      transferableParams.set(`${group}Mode`, mode);
+      codes.forEach((code) => transferableParams.append(group, code));
+      pending.forEach((reference) =>
+        transferableParams.append(`${group}Pending`, reference),
+      );
+    }
+  }
 
   const resultsUrl = new URL("results/", YEAR_SITES[targetYear].homeUrl);
   const query = transferableParams.toString();

@@ -25,6 +25,7 @@ import {
   type ScoreSubject,
 } from "./ScoreForm";
 import { PageNavigation, SubpageHeader } from "./PageNavigation";
+import { YearTransferNotice } from "./YearTransferNotice";
 import {
   EMPTY_APCS_SCORES,
   EMPTY_SCORES,
@@ -183,6 +184,7 @@ function HydratedQueryWorkspace({
         academicCategoryIds: [],
         learningGroupIds: [],
         programSelections: EMPTY_GROUPED_PROGRAM_SELECTIONS,
+        pendingProgramSelections: undefined,
       };
     });
     setFilterChangeNotice(null);
@@ -264,6 +266,7 @@ function HydratedQueryWorkspace({
   return (
     <main className="subpage-main query-page">
       <SubpageHeader kicker="YOUR PROFILE" title="輸入成績與篩選校系" />
+      <YearTransferNotice query={query} />
 
       <form className="query-section standalone-query" onSubmit={showResults}>
         <div className="query-intro">
@@ -339,6 +342,10 @@ function HydratedQueryWorkspace({
                 programSelections: {
                   ...current.programSelections,
                   [group]: value,
+                },
+                pendingProgramSelections: {
+                  ...current.pendingProgramSelections,
+                  [group]: [],
                 },
               }))
             }

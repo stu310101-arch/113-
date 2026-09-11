@@ -320,6 +320,7 @@ export function FilterPanel({
           next = toggleProgramCodes(next, programCodes);
         }
       });
+      if (next === programSelections[group]) return;
       onProgramSelectionChange(
         group,
         normalizeProgramSelection(group, next),

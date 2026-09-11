@@ -24,6 +24,7 @@ import {
 } from "./ProgramResultTable";
 import { SCORE_SUBJECTS } from "./ScoreForm";
 import { YearSwitcher } from "./YearSwitcher";
+import { YearTransferNotice } from "./YearTransferNotice";
 import {
   queryStateToParams,
   restoreQueryState,
@@ -241,15 +242,10 @@ function HydratedResultsWorkspace({ programs }: ResultsWorkspaceProps) {
   }, [query]);
 
   const evaluation = useMemo(() => {
-    const hasProgramSelection =
-      query.programSelections.自然組.mode !== "none" ||
-      query.programSelections.社會組.mode !== "none";
     const criteria: ProgramFilterCriteria = {
       schoolGroupIds: query.schoolGroupIds,
       customSchoolIds: query.customSchoolIds,
-      groupedProgramSelections: hasProgramSelection
-        ? query.programSelections
-        : undefined,
+      groupedProgramSelections: query.programSelections,
       groupTags:
         query.filterMethod === "academic-categories"
           ? query.groupSelection
@@ -393,6 +389,12 @@ function HydratedResultsWorkspace({ programs }: ResultsWorkspaceProps) {
         variant="results"
       />
       <SubpageHeader kicker="YOUR RESULTS" title="一階篩選回測結果" />
+      <YearTransferNotice query={query} />
+      {!hasDepartmentFilter ? (
+        <div className="filter-change-notice" role="status">
+          <p>尚未選取校系，請點「修改成績或條件」選擇要比對的校系。</p>
+        </div>
+      ) : null}
 
       <section className="results-section standalone-results" aria-live="polite">
         <div className="results-heading">

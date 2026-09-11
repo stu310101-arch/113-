@@ -10,6 +10,7 @@ import {
   type SchoolGroupId,
 } from "../config/schoolGroups";
 import type { ApplicantGender, GroupTag } from "../lib/types";
+import { isProgramReference } from "../lib/yearProgramSelection";
 import {
   isLearningGroupId,
   type LearningGroupId,
@@ -46,6 +47,7 @@ export type AdmissionQueryState = {
   schoolGroupIds: SchoolGroupId[];
   customSchoolIds: string[];
   programSelections: GroupedProgramSelections;
+  pendingProgramSelections?: Partial<Record<GroupTag, string[]>>;
   learningGroupIds: LearningGroupId[];
 };
 
@@ -213,10 +215,20 @@ function safeProgramSelection(value: unknown): ProgramSelection {
     return { mode, codes: [] };
   }
 
-  const codes = safeProgramCodes(candidate.codes);
-  return codes.length > 0
-    ? { mode, codes }
-    : { mode: "none", codes: [] };
+  return { mode, codes: safeProgramCodes(candidate.codes) };
+}
+
+function safePendingProgramSelections(
+  value: unknown,
+): Pick<AdmissionQueryState, "pendingProgramSelections"> {
+  const candidate = value && typeof value === "object"
+    ? value as Partial<Record<GroupTag, unknown>>
+    : {};
+  const natural = safeStringArray(candidate.自然組).filter(isProgramReference);
+  const social = safeStringArray(candidate.社會組).filter(isProgramReference);
+  return natural.length || social.length
+    ? { pendingProgramSelections: { 自然組: natural, 社會組: social } }
+    : {};
 }
 
 function safeGroupedProgramSelections(
@@ -293,6 +305,7 @@ function normalizeStoredState(
         ? customSchoolIds
         : [],
     programSelections: safeGroupedProgramSelections(candidate.programSelections),
+    ...safePendingProgramSelections(candidate.pendingProgramSelections),
     learningGroupIds,
   };
 }
@@ -366,6 +379,10 @@ export function queryStateFromParams(
         ? customSchoolIds
         : [],
     programSelections,
+    ...safePendingProgramSelections({
+      自然組: params.getAll("naturalPending"),
+      社會組: params.getAll("socialPending"),
+    }),
     learningGroupIds,
   };
 }
@@ -415,6 +432,11 @@ export function queryStateToParams(state: AdmissionQueryState): URLSearchParams 
     if (selection.mode === "none") return;
     params.set(names.mode, selection.mode);
     selection.codes.forEach((code) => params.append(names.code, code));
+    if (selection.mode === "include" || selection.mode === "exclude") {
+      safeStringArray(state.pendingProgramSelections?.[group])
+        .filter(isProgramReference)
+        .forEach((reference) => params.append(`${names.code}Pending`, reference));
+    }
   });
 
   return params;
@@ -440,6 +462,8 @@ export function restoreQueryState(): AdmissionQueryState {
     "natural",
     "socialMode",
     "social",
+    "naturalPending",
+    "socialPending",
   ]);
   if ([...params.keys()].some((key) => queryKeys.has(key))) {
     return queryStateFromParams(params);

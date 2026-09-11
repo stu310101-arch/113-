@@ -25,7 +25,7 @@ export function YearSwitcher({
     >
       <p className="year-switcher__label">
         {isResultsSwitcher
-          ? "使用相同成績查看其他學年度"
+          ? "使用相同成績與校系選擇查看其他學年度"
           : "選擇回測學年度"}
       </p>
       <div className="year-switcher__links">
@@ -50,7 +50,7 @@ export function YearSwitcher({
           }
 
           const href = isResultsSwitcher
-            ? buildYearResultsUrl(year, searchParams)
+            ? buildYearResultsUrl(year, searchParams, currentYear)
             : YEAR_SITES[year].homeUrl;
 
           return (
